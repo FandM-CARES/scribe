@@ -1,5 +1,7 @@
 # SCRIBE: Social Cross-Robot Interface for Behavior Execution
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25402191.svg)](https://doi.org/10.5281/zenodo.25402191)
+
 ROS2 Humble workspace for driving social robot behaviors (speech, eyes, head
 gestures, gaze, pointing) from either scripted JSON action lists or live
 Gemini-generated responses to a spoken/typed question. The same generic
@@ -408,4 +410,7 @@ Marshall College.
 - **Willie Wilson** (maintainer), jrw@fandm.edu
 - **Maddie Mealey**, mmealey@fandm.edu
 
-To cite this software, see [`CITATION.cff`](CITATION.cff).
+To cite this software, use DOI
+[10.5281/zenodo.25402191](https://doi.org/10.5281/zenodo.25402191)
+(all versions) or see [`CITATION.cff`](CITATION.cff). Version 0.1.0 is
+[10.5281/zenodo.25402192](https://doi.org/10.5281/zenodo.25402192).
