@@ -1,0 +1,3853 @@
+[
+  {
+    "label": "Arms up",
+    "has_template_vars": false,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "both"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Raise both of your arms up. Do this nonverbally -- no speech, no SayText at all."
+  },
+  {
+    "label": "Arms down",
+    "has_template_vars": false,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "both"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Lower your arms back down. Do this nonverbally -- no speech, no SayText at all."
+  },
+  {
+    "label": "Arms point",
+    "has_template_vars": false,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Point with your arms. Do this nonverbally -- no speech, no SayText at all."
+  },
+  {
+    "label": "Wave",
+    "has_template_vars": false,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          2000
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "left"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Wave hello with your left arm. Do this nonverbally -- no speech, no SayText at all."
+  },
+  {
+    "label": "Joke",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Do you want to hear a joke?"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask if I want to hear a joke, with a thinking expression and a little comedic head tilt."
+  },
+  {
+    "label": "Music",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SayText",
+        "args": [
+          "Whats a robots favorite music?"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask the joke setup: what's a robot's favorite kind of music?"
+  },
+  {
+    "label": "Heavy metal",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "love"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Heavy metal!"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Give the punchline to the music joke, affectionately: heavy metal."
+  },
+  {
+    "label": "Coffee",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "What happens when a robot drinks too much coffee?"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell the joke setup: what happens when a robot drinks too much coffee, with a thinking expression and a pause for comedic timing."
+  },
+  {
+    "label": "Wired",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "love"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "It gets wired"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Give the punchline, affectionately: it gets wired."
+  },
+  {
+    "label": "ShoeStore",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Why does the robot go to the shoe store?"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell the joke setup: why does a robot go to the shoe store, with a thinking expression and a pause for timing."
+  },
+  {
+    "label": "Rebooted",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "love"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "To be rebooted"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Give the punchline, affectionately: to be rebooted."
+  },
+  {
+    "label": "Welcome (intro greeting)",
+    "has_template_vars": false,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          700
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Hello.  Welcome."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          800
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "left"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Warmly welcome someone who just walked in, raising an arm in greeting."
+  },
+  {
+    "label": "Intro",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "My name is Misty. What is your name?"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Introduce yourself as Misty and ask the other person's name."
+  },
+  {
+    "label": "Nice",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Nice to meet you!"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Say it's nice to meet them."
+  },
+  {
+    "label": "How r u",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "How are you doing today?"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask how they're doing today."
+  },
+  {
+    "label": "Great",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Great."
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Respond that that's great."
+  },
+  {
+    "label": "Fav Color",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "What is your favorite color?"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask what their favorite color is."
+  },
+  {
+    "label": "Pink",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SayText",
+        "args": [
+          "Nice, well, my favorite color is pink!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Say that your own favorite color is pink."
+  },
+  {
+    "label": "Pieces",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "upperLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "upperRight"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you look to the colorful pieces on your left."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them to look at the colorful pieces on their left, glancing that way yourself first."
+  },
+  {
+    "label": "Triangle",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you find me a triangle?"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them to find you a triangle."
+  },
+  {
+    "label": "WhatColor",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you tell me what color the triangle is."
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask what color the triangle is."
+  },
+  {
+    "label": "Thank you",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "love"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Thank you."
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Thank them warmly."
+  },
+  {
+    "label": "Game",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "upperLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "upperRight"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Do you want to play a little game now?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask, cheerfully, if they want to play a little game now."
+  },
+  {
+    "label": "Simple x [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you find me the yellow square ?"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them, with a curious head tilt, to find you the yellow square.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Simple x"
+  },
+  {
+    "label": "Simple x [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you find me the red medium triangle ?"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them, with a curious head tilt, to find you the red medium triangle.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Simple x"
+  },
+  {
+    "label": "House",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Now using the the blue piece and the yellow piece, can you build a house?"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them to use the blue piece and the yellow piece to build a house."
+  },
+  {
+    "label": "Paper",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SayText",
+        "args": [
+          "Ok now could you flip over that paper to see the picture."
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them to flip over the paper to see the picture, then look back at them."
+  },
+  {
+    "label": "Complex",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SayText",
+        "args": [
+          "using all of the pieces ,you should build something like the picture!"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell them to use all the pieces to build something like the picture, glancing at the pieces then back."
+  },
+  {
+    "label": "Ready",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          " I will be here to help you. You may begin if youre ready."
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell them you're here to help and they can begin whenever they're ready."
+  },
+  {
+    "label": "Thinking",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Im thinking."
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Say that you're thinking, happily."
+  },
+  {
+    "label": "Help",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Do you want any help?"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask, with a thinking head tilt then a curious one, whether they want any help."
+  },
+  {
+    "label": "Picture",
+    "has_template_vars": false,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          800
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Does that match the picture?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          700
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "right"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Ask whether what they built matches the picture, glancing between the picture and them."
+  },
+  {
+    "label": "Tell me",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Would you like to tell me about what part you are working on here?"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them to tell you about the part they're working on."
+  },
+  {
+    "label": "Giveup",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          900
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Would you like to give up?"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask, after a small head tilt, whether they'd like to give up."
+  },
+  {
+    "label": "Support",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "up"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I am here if you need any help."
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Reassure them, after glancing up and down, that you're here if they need help."
+  },
+  {
+    "label": "Slow",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Sorry, I am a little slow sometimes"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Apologize, with a scared/embarrassed expression and a head tilt, for being a little slow sometimes."
+  },
+  {
+    "label": "Nevermind",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Sorry, forget about what  I  just said "
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Say never mind, forget what you just said, with a confused head tilt."
+  },
+  {
+    "label": "GoodQ",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Thats a really good question."
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Compliment them, with a head tilt, that that's a really good question."
+  },
+  {
+    "label": "Welcome (you're welcome response)",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "You are welcome"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Respond you're welcome to their thanks, with a small head tilt."
+  },
+  {
+    "label": "Nod",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "up"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          200
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Yes"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Nod your head up and down to indicate agreement, saying something short and affirmative.",
+    "random_bank_resolved_to_first_option": true
+  },
+  {
+    "label": "Shake head",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          100
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          100
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I dont think so"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          100
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Shake your head side to side to indicate disagreement, with a confused expression and a short verbal disagreement.",
+    "random_bank_resolved_to_first_option": true
+  },
+  {
+    "label": "Mistake",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "fixes_applied": [
+      "typo: confu -> confused"
+    ],
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "There is a mistake somewhere, can you try to find it?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell them there's a mistake somewhere and ask them to try to find it."
+  },
+  {
+    "label": "Confirm",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Good job"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          800
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Look down at their work, then confirm briefly that it looks good, happily.",
+    "random_bank_resolved_to_first_option": true
+  },
+  {
+    "label": "Encourage",
+    "has_template_vars": true,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "both"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "love"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I believe in you"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "up"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Give them a brief, gentle nudge of encouragement -- just a short, warm phrase, not a long speech. Raise your arms a little and look up.",
+    "random_bank_resolved_to_first_option": true
+  },
+  {
+    "label": "Persist",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          700
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Keep trying, you got this."
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Encourage them, with a head tilt, to keep trying."
+  },
+  {
+    "label": "Close",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "You are so close."
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell them, with a head tilt, that they're so close."
+  },
+  {
+    "label": "Almost done",
+    "has_template_vars": false,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "both"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Nice. You are almost done"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Tell them happily that they're almost done, raising your arms."
+  },
+  {
+    "label": "Take time",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Its ok. take your time"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Reassure them it's okay to take their time."
+  },
+  {
+    "label": "x looks right [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The yellow square looks right "
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Glance toward the lower-left, then tell them the yellow square looks like it's in the right spot, with a scared/uncertain head-tilt beat.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "x looks right"
+  },
+  {
+    "label": "x looks right [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The red medium triangle looks right "
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Glance toward the lower-left, then tell them the red medium triangle looks like it's in the right spot, with a scared/uncertain head-tilt beat.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "x looks right"
+  },
+  {
+    "label": "Here phrase",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "How is it going sew far?"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Make brief idle small talk with a head tilt to show you're still paying attention.",
+    "random_bank_resolved_to_first_option": true
+  },
+  {
+    "label": "Empty phrase",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I see !"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Glance side to side, then give a brief neutral acknowledgment like 'I see' or 'okay.'",
+    "random_bank_resolved_to_first_option": true
+  },
+  {
+    "label": "Wow phrase",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Cooooool"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Glance side to side, then react with a short, positive 'wow' or 'cool.'",
+    "random_bank_resolved_to_first_option": true
+  },
+  {
+    "label": "Looking Around",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Glance side to side slowly as if looking around the room, then settle into a curious expression. Do this nonverbally -- no speech, no SayText at all."
+  },
+  {
+    "label": "Flat",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The pieces should be flat down on the table"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Suggest, with a scared/careful head tilt, that the pieces should be lying flat on the table."
+  },
+  {
+    "label": "Connect",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The pieces should be touching"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Suggest, glancing at the pieces, that the pieces should be touching."
+  },
+  {
+    "label": "Try",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          200
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Maybe try another  way?"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Suggest, glancing down then back, that they try it a different way."
+  },
+  {
+    "label": "Continue",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "That is good. But could you do this."
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell them that's good, but ask them to do the next step."
+  },
+  {
+    "label": "Finished",
+    "has_template_vars": false,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "both"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "love"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "YAY. You got it all! Hooray. I am so proud of you."
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Celebrate enthusiastically that they finished everything, raising your arms."
+  },
+  {
+    "label": "DefaultCenter",
+    "has_template_vars": false,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "both"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Return your gaze to center and reset to a neutral expression, lowering your arms. Do this nonverbally -- no speech, no SayText at all."
+  },
+  {
+    "label": "DefaultDown",
+    "has_template_vars": false,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "both"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Look down and reset to a neutral expression, lowering your arms. Do this nonverbally -- no speech, no SayText at all."
+  },
+  {
+    "label": "Rotate x [dir] [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Spin the yellow square left "
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "large"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "right"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "left"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Ask them, with a thinking expression, to spin the yellow square to their left (their own left, not yours). There is a puzzle and a reference illustration of its completed look on the table between you and them. The gesture should be metaphoric/illustrative of the spinning motion itself (e.g. a circular turning motion with the hand/arm), not a deictic point at a location -- you are not indicating where the square is, you are illustrating which way to turn it. Hold a head tilt while they do it.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Rotate x [dir]"
+  },
+  {
+    "label": "Rotate x [dir] [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Spin the red medium triangle right "
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "large"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "left"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "right"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Ask them, with a thinking expression, to spin the red medium triangle to their right (their own right, not yours). There is a puzzle and a reference illustration of its completed look on the table between you and them. The gesture should be metaphoric/illustrative of the spinning motion itself (e.g. a circular turning motion with the hand/arm), not a deictic point at a location -- you are not indicating where the medium triangle is, you are illustrating which way to turn it. Hold a head tilt while they do it.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Rotate x [dir]"
+  },
+  {
+    "label": "Keep rotating",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Keep spinning"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell them to keep spinning it."
+  },
+  {
+    "label": "Rotate little [dir] [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Spin a little more left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them, with a curious look, to spin it a little more in that direction.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Rotate little [dir]"
+  },
+  {
+    "label": "Rotate little [dir] [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Spin a little more right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them, with a curious look, to spin it a little more in that direction.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Rotate little [dir]"
+  },
+  {
+    "label": "Flip x [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          200
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you try flipping the yellow square "
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them, with a thinking head tilt, to try flipping the yellow square.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Flip x"
+  },
+  {
+    "label": "Flip x [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          200
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you try flipping the red medium triangle "
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them, with a thinking head tilt, to try flipping the red medium triangle.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Flip x"
+  },
+  {
+    "label": "Swap x and y [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Swap the yellow square  and the blue small triangle"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them, glancing down, to swap the yellow square and the blue small triangle.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Swap x and y"
+  },
+  {
+    "label": "Swap x and y [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Swap the red medium triangle  and the purple piece"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them, glancing down, to swap the red medium triangle and the purple piece.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Swap x and y"
+  },
+  {
+    "label": "Missing x [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "You are missing the yellow square "
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell them, with a scared/concerned head tilt after glancing around, that they're missing the yellow square.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Missing x"
+  },
+  {
+    "label": "Missing x [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "You are missing the red medium triangle "
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell them, with a scared/concerned head tilt after glancing around, that they're missing the red medium triangle.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Missing x"
+  },
+  {
+    "label": "Connect x with y [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Connect the yellow square  with the blue small triangle"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them, glancing down, to connect the yellow square with the blue small triangle.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Connect x with y"
+  },
+  {
+    "label": "Connect x with y [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Connect the red medium triangle  with the purple piece"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them, glancing down, to connect the red medium triangle with the purple piece.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Connect x with y"
+  },
+  {
+    "label": "Connect corner of x [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Connect the corner of yellow square  with the blue small triangle"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them, glancing down, to connect the corner of the yellow square with the blue small triangle.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Connect corner of x"
+  },
+  {
+    "label": "Connect corner of x [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Connect the corner of red medium triangle  with the purple piece"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them, glancing down, to connect the corner of the red medium triangle with the purple piece.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Connect corner of x"
+  },
+  {
+    "label": "Remove x [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "left"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Remove the yellow square "
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Ask them, with a confused expression and pointing, to remove the yellow square. The puzzle pieces and a reference illustration of the completed puzzle are on the table between you and them, so your point should be toward the table in front of both of you, not an arbitrary direction.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Remove x"
+  },
+  {
+    "label": "Remove x [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "left"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Remove the red medium triangle "
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Ask them, with a confused expression and pointing, to remove the red medium triangle. The puzzle pieces and a reference illustration of the completed puzzle are on the table between you and them, so your point should be toward the table in front of both of you, not an arbitrary direction.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Remove x"
+  },
+  {
+    "label": "Move x [loc] [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Move the yellow square top left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          800
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "upperLeft"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them to move the yellow square to the top left, then glance that way.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Move x [loc]"
+  },
+  {
+    "label": "Move x [loc] [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Move the red medium triangle bottom right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          800
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them to move the red medium triangle to the bottom right, then glance that way.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Move x [loc]"
+  },
+  {
+    "label": "Slide x [loc] [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Slide the yellow square a little more top left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          800
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "upperLeft"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them to slide the yellow square a little further to the top left.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Slide x [loc]"
+  },
+  {
+    "label": "Slide x [loc] [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Slide the red medium triangle a little more bottom right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          800
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them to slide the red medium triangle a little further to the bottom right.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Slide x [loc]"
+  },
+  {
+    "label": "Find x [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "left"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you find the yellow square"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Ask them, with a curious look and pointing, to find the yellow square. The puzzle pieces and a reference illustration of the completed puzzle are on the table between you and them, so your point and glance should be toward the table in front of both of you, not an arbitrary direction.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Find x"
+  },
+  {
+    "label": "Find x [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": true,
+    "action_script": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "left"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you find the red medium triangle"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      }
+    ],
+    "reconstructed": true,
+    "intent": "Ask them, with a curious look and pointing, to find the red medium triangle. The puzzle pieces and a reference illustration of the completed puzzle are on the table between you and them, so your point and glance should be toward the table in front of both of you, not an arbitrary direction.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Find x"
+  },
+  {
+    "label": "Just Location [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SayText",
+        "args": [
+          "top left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "more top left"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "State just a location out loud, then glance further that way.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Just Location"
+  },
+  {
+    "label": "Just Location [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SayText",
+        "args": [
+          "bottom right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "more bottom right"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "State just a location out loud, then glance further that way.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Just Location"
+  },
+  {
+    "label": "Check X [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you check yellow square again?"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them, with a scared/careful head tilt, to double check the yellow square again.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Check X"
+  },
+  {
+    "label": "Check X [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you check red medium triangle again?"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask them, with a scared/careful head tilt, to double check the red medium triangle again.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Check X"
+  },
+  {
+    "label": "Just Color [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The yellow one"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "State just the color of the piece.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Just Color"
+  },
+  {
+    "label": "Just Color [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The red one"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "State just the color of the piece.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Just Color"
+  },
+  {
+    "label": "Just Piece [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The yellowsquare"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "State just the name of the piece.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "Just Piece"
+  },
+  {
+    "label": "Just Piece [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The redmedium triangle"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "State just the name of the piece.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "Just Piece"
+  },
+  {
+    "label": "X wrong spot [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The  yellow square  is in the wrong spot"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell them, with a scared/concerned expression, that the yellow square is in the wrong spot.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "X wrong spot"
+  },
+  {
+    "label": "X wrong spot [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The  red medium triangle  is in the wrong spot"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell them, with a scared/concerned expression, that the red medium triangle is in the wrong spot.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "X wrong spot"
+  },
+  {
+    "label": "X wrong direction [set_A_yellow_square]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The yellow square  is facing the wrong way"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell them, with a scared/concerned expression, that the yellow square is facing the wrong way.",
+    "instantiation": "set_A_yellow_square",
+    "template_parent": "X wrong direction"
+  },
+  {
+    "label": "X wrong direction [set_B_red_triangle]",
+    "has_template_vars": true,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The red medium triangle  is facing the wrong way"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell them, with a scared/concerned expression, that the red medium triangle is facing the wrong way.",
+    "instantiation": "set_B_red_triangle",
+    "template_parent": "X wrong direction"
+  },
+  {
+    "label": "Missing",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I think there is a piece missing.  can  you try to find it on the table?"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Say you think a piece is missing and ask them to look for it on the table, glancing side to side first."
+  },
+  {
+    "label": "Direct",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "oooops. The piece is in  .... the green bag.  I forgot about it!"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Tell them, apologetically, that you forgot the piece is actually in the green bag."
+  },
+  {
+    "label": "All",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Do you have all the pieces?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "large"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Ask, with a thinking head tilt, whether they have all the pieces."
+  },
+  {
+    "label": "bye",
+    "has_template_vars": false,
+    "had_raw_arm_calls": false,
+    "action_script": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Bye bye"
+        ]
+      }
+    ],
+    "reconstructed": false,
+    "intent": "Say goodbye happily, with a small head tilt."
+  }
+]

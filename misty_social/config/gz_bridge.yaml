@@ -1,0 +1,29 @@
+- ros_topic_name: "/misty/joint/HEAD_JOINT/cmd_pos"
+  gz_topic_name: "/model/misty/joint/HEAD_JOINT/0/cmd_pos"
+  type: "gz.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/misty/joint/NECK_JOINT/cmd_pos"
+  gz_topic_name: "/model/misty/joint/NECK_JOINT/0/cmd_pos"
+  type: "gz.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/misty/joint/TILT_JOINT/cmd_pos"
+  gz_topic_name: "/model/misty/joint/TILT_JOINT/0/cmd_pos"
+  type: "gz.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/misty/joint/LEFT_ARM_CONNECTOR_JOINT/cmd_pos"
+  gz_topic_name: "/model/misty/joint/LEFT_ARM_CONNECTOR_JOINT/0/cmd_pos"
+  type: "gz.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/misty/joint/RIGHT_ARM_CONNECTOR_JOINT/cmd_pos"
+  gz_topic_name: "/model/misty/joint/RIGHT_ARM_CONNECTOR_JOINT/0/cmd_pos"
+  type: "gz.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/misty/cmd_vel"
+  gz_topic_name: "/model/misty/cmd_vel"
+  type: "gz.msgs.Twist"
+  direction: ROS_TO_GZ

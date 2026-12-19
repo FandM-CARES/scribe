@@ -1,0 +1,21 @@
+{
+  "intent": "wave",
+  "description": "Wave hello with right arm",
+  "actionList": [
+    {"name": "SetEyes", "args": ["happy"]},
+    {"name": "PointAt", "args": ["up", "right"]},
+    {"name": "Pause", "args": ["400"]},
+    {"name": "PointAt", "args": ["upperRight", "right"]},
+    {"name": "Pause", "args": ["400"]},
+    {"name": "PointAt", "args": ["up", "right"]},
+    {"name": "Pause", "args": ["400"]},
+    {"name": "PointAt", "args": ["upperRight", "right"]},
+    {"name": "Pause", "args": ["400"]},
+    {"name": "PointAt", "args": ["up", "right"]},
+    {"name": "Pause", "args": ["400"]},
+    {"name": "PointAt", "args": ["upperRight", "right"]},
+    {"name": "Pause", "args": ["400"]},
+    {"name": "PointAt", "args": ["default", "right"]},
+    {"name": "SetEyes", "args": ["neutral"]}
+  ]
+}

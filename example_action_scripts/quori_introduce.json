@@ -1,0 +1,18 @@
+{
+  "intent": "introduce",
+  "description": "Introduce Quori without using arms",
+  "actionList": [
+    {"name": "SetEyes", "args": ["happy"]},
+    {"name": "LookInDirection", "args": ["center"]},
+    {"name": "SayText", "args": ["Hi there! My name is Quori!"]},
+    {"name": "Pause", "args": ["500"]},
+    {"name": "TiltHead", "args": ["right", "small"]},
+    {"name": "Pause", "args": ["300"]},
+    {"name": "SayText", "args": ["I'm a social robot and I love meeting new people!"]},
+    {"name": "TiltHead", "args": ["middle", "small"]},
+    {"name": "Pause", "args": ["500"]},
+    {"name": "SayText", "args": ["It's nice to meet you! How can I help you today?"]},
+    {"name": "Pause", "args": ["500"]},
+    {"name": "SetEyes", "args": ["neutral"]}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "intent": "joke",
+  "description": "Tell a joke with some comedic timing",
+  "actionList": [
+    {"name": "SetEyes", "args": ["thinking"]},
+    {"name": "LookInDirection", "args": ["center"]},
+    {"name": "SayText", "args": ["What is a robot's favorite snack?"]},
+    {"name": "Pause", "args": ["500"]},
+    {"name": "SetEyes", "args": ["thinking"]},
+    {"name": "TiltHead", "args": ["left", "small"]},
+    {"name": "Pause", "args": ["2000"]},
+    {"name": "SayText", "args": ["Microchips"]},
+    {"name": "SetEyes", "args": ["love"]},
+    {"name": "Pause", "args": ["2000"]},
+    {"name": "SetEyes", "args": ["default"]}
+  ]
+}

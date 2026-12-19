@@ -1,0 +1,17 @@
+{
+  "intent": "shake",
+  "description": "Shake head no",
+  "actionList": [
+    {"name": "SetEyes", "args": ["confused"]},
+    {"name": "LookInDirection", "args": ["left"]},
+    {"name": "Pause", "args": ["300"]},
+    {"name": "LookInDirection", "args": ["right"]},
+    {"name": "Pause", "args": ["300"]},
+    {"name": "LookInDirection", "args": ["left"]},
+    {"name": "Pause", "args": ["300"]},
+    {"name": "LookInDirection", "args": ["right"]},
+    {"name": "Pause", "args": ["300"]},
+    {"name": "LookInDirection", "args": ["center"]},
+    {"name": "SetEyes", "args": ["neutral"]}
+  ]
+}

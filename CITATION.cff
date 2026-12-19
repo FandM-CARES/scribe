@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "SCRIBE: Social Cross-Robot Interface for Behavior Execution"
+type: software
+version: "0.1.0"
+date-released: "2026-12-18"
+license: MIT
+authors:
+  - given-names: Willie
+    family-names: Wilson
+    email: jrw@fandm.edu
+    affiliation: "CARES Lab, Franklin & Marshall College"
+  - given-names: Maddie
+    family-names: Mealey
+    email: mmealey@fandm.edu
+    affiliation: "CARES Lab, Franklin & Marshall College"
+url: "https://fandm-cares.github.io"
+repository-code: "https://github.com/FandM-CARES/scribe"
+keywords:
+  - ROS 2
+  - social robotics
+  - human-robot interaction
+  - large language models
+  - Misty II
+  - Quori
+  - NAO

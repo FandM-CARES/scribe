@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Social Robot Teleop Panel</title>
+  <script src="https://cdn.jsdelivr.net/npm/roslib@1/build/roslib.min.js"></script>
+  <style>
+    body { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 14px; margin: 16px; }
+    #topbar { display: flex; gap: 16px; align-items: center; flex-wrap: wrap;
+              border: 1px solid #999; padding: 10px; margin-bottom: 12px; }
+    #topbar label { font-weight: bold; }
+    #status { padding: 2px 10px; border-radius: 10px; color: white; }
+    #status.disconnected { background: #b33; }
+    #status.connected { background: #2a2; }
+    #filter { flex: 1; min-width: 160px; padding: 4px; }
+    #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px; }
+    button.behavior { text-align: left; padding: 6px 8px; border: 1px solid #888; background: #f4f4f4;
+                       cursor: pointer; }
+    button.behavior:hover { background: #e0e8ff; }
+    button.behavior:disabled { opacity: 0.5; cursor: default; }
+    button.behavior .noscript { color: #a33; font-style: italic; }
+    #log { margin-top: 14px; height: 180px; overflow-y: auto; background: #111; color: #ddd;
+           font-family: monospace; font-size: 12px; padding: 8px; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+
+  <h2>Social Robot Teleop Panel</h2>
+  <p style="max-width: 700px;">
+    Sends a pre-generated, fixed action script per button press over the same
+    <code>/social_robot/*</code> service interface every backend implements —
+    this page has no platform-specific logic beyond which script variant it
+    sends. <b>Only one robot's controller node should be running at a time</b>
+    (start the matching launch file before connecting); the platform selector
+    below picks which pre-generated script variant to send, it does not
+    switch which ROS graph this page talks to.
+  </p>
+
+  <div id="topbar">
+    <label>rosbridge URL</label>
+    <input id="rosbridgeUrl" value="ws://localhost:9090" size="24">
+    <button id="connectBtn">Connect</button>
+    <span id="status" class="disconnected">disconnected</span>
+
+    <label>Platform</label>
+    <select id="platform">
+      <option value="misty">Misty (original/reconstructed)</option>
+      <option value="quori">Quori (descriptor-generated)</option>
+      <option value="nao">NAO (descriptor-generated)</option>
+    </select>
+
+    <input id="filter" placeholder="filter behaviors by name...">
+  </div>
+
+  <div id="grid"></div>
+
+  <div id="log"></div>
+
+<script>
+  const ACTION_MAP = {
+    SayText:          {type: 'social_robot_interfaces/srv/Say',             path: 'say',       fields: ['text']},
+    LookInDirection:  {type: 'social_robot_interfaces/srv/LookInDirection', path: 'look',      fields: ['direction']},
+    PointAt:          {type: 'social_robot_interfaces/srv/PointAt',        path: 'point',     fields: ['direction', 'arm']},
+    TiltHead:         {type: 'social_robot_interfaces/srv/TiltHead',       path: 'tilt',      fields: ['direction', 'amount']},
+    SetEyes:          {type: 'social_robot_interfaces/srv/SetEyes',        path: 'set_eyes',  fields: ['emotion']},
+    Pause:            {type: 'social_robot_interfaces/srv/Pause',          path: 'pause',     fields: ['milliseconds']},
+  };
+
+  let ros = null;
+  let library = [];
+
+  function log(msg) {
+    const el = document.getElementById('log');
+    const line = document.createElement('div');
+    line.textContent = `[${new Date().toLocaleTimeString()}] ${msg}`;
+    el.appendChild(line);
+    el.scrollTop = el.scrollHeight;
+  }
+
+  function setStatus(connected) {
+    const el = document.getElementById('status');
+    el.textContent = connected ? 'connected' : 'disconnected';
+    el.className = connected ? 'connected' : 'disconnected';
+    document.querySelectorAll('button.behavior').forEach(b => b.disabled = !connected);
+  }
+
+  document.getElementById('connectBtn').onclick = () => {
+    const url = document.getElementById('rosbridgeUrl').value;
+    if (ros) { ros.close(); }
+    ros = new ROSLIB.Ros({url});
+    ros.on('connection', () => { log(`connected to ${url}`); setStatus(true); });
+    ros.on('close', () => { log('connection closed'); setStatus(false); });
+    ros.on('error', (e) => { log(`connection error: ${e}`); setStatus(false); });
+  };
+
+  function callAction(action) {
+    return new Promise((resolve, reject) => {
+      const spec = ACTION_MAP[action.name];
+      if (!spec) { log(`  no mapping for action ${action.name}, skipping`); resolve(); return; }
+      const args = action.args || [];
+      const req = {};
+      spec.fields.forEach((field, i) => {
+        if (i >= args.length) return;
+        req[field] = (field === 'milliseconds') ? parseInt(args[i], 10) : String(args[i]);
+      });
+      const service = new ROSLIB.Service({ros, name: `/social_robot/${spec.path}`, serviceType: spec.type});
+      log(`  -> ${action.name}(${JSON.stringify(args)})`);
+      service.callService(req, (result) => {
+        if (result && result.success === false) {
+          log(`     fail: ${result.message}`);
+        }
+        resolve();
+      }, (err) => { log(`     error: ${err}`); resolve(); });
+    });
+  }
+
+  async function runScript(label, script) {
+    if (!script || script.length === 0) {
+      log(`"${label}": no script for this platform`);
+      return;
+    }
+    log(`running "${label}"`);
+    for (const action of script) {
+      await callAction(action);
+    }
+    log(`done: "${label}"`);
+  }
+
+  function render() {
+    const grid = document.getElementById('grid');
+    grid.innerHTML = '';
+    const filterText = document.getElementById('filter').value.toLowerCase();
+    const platform = document.getElementById('platform').value;
+    for (const entry of library) {
+      if (filterText && !entry.label.toLowerCase().includes(filterText)) continue;
+      const btn = document.createElement('button');
+      btn.className = 'behavior';
+      const script = entry[platform];
+      const missing = !script || script.length === 0;
+      btn.innerHTML = entry.label + (missing ? ' <span class="noscript">(no script)</span>' : '');
+      btn.disabled = !ros || !ros.isConnected || missing;
+      btn.onclick = () => runScript(entry.label, entry[document.getElementById('platform').value]);
+      grid.appendChild(btn);
+    }
+  }
+
+  document.getElementById('platform').onchange = render;
+  document.getElementById('filter').oninput = render;
+
+  fetch('teleop_library.json')
+    .then(r => r.json())
+    .then(data => { library = data; render(); log(`loaded ${data.length} behaviors`); })
+    .catch(e => log(`failed to load teleop_library.json: ${e} (serve this directory over http, don't open the file directly)`));
+</script>
+
+</body>
+</html>

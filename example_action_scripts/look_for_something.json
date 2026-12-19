@@ -1,0 +1,27 @@
+{
+  "intent": "look_for_something",
+  "description": "Look around as if searching for something",
+  "actionList": [
+    {"name": "SetEyes", "args": ["thinking"]},
+    {"name": "LookInDirection", "args": ["left"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "LookInDirection", "args": ["upperLeft"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "LookInDirection", "args": ["up"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "LookInDirection", "args": ["upperRight"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "LookInDirection", "args": ["right"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "LookInDirection", "args": ["lowerRight"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "LookInDirection", "args": ["center"]},
+    {"name": "Pause", "args": ["500"]},
+    {"name": "SetEyes", "args": ["confused"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "LookInDirection", "args": ["lowerLeft"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "LookInDirection", "args": ["center"]},
+    {"name": "SetEyes", "args": ["neutral"]}
+  ]
+}

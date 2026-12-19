@@ -1,0 +1,360 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://ros.org/wiki/xacro">
+
+  <gazebo reference="base_footprint"/>
+  <gazebo reference="base_link"/>
+  <gazebo reference="twist_offset_link"/>
+  <gazebo reference="twist_offset_joint"/>
+
+  <gazebo reference="diff_base_link">
+    <material>Gazebo/Gray</material>
+  </gazebo>
+
+  <gazebo reference="spine_link">
+    <material>Gazebo/Gray</material>
+  </gazebo>
+
+  <gazebo reference="collar_link"/>
+  <gazebo reference="spine_joint"/>
+
+  <gazebo reference="neck_link">
+    <material>Gazebo/White</material>
+  </gazebo>
+
+  <gazebo reference="head_link">
+    <material>Gazebo/White</material>
+  </gazebo>
+
+  <gazebo reference="bucket_mesh">
+    <material>Gazebo/White</material>
+  </gazebo>
+  <gazebo reference="torso_mesh">
+    <material>Gazebo/White</material>
+  </gazebo>
+  <gazebo reference="skirt_mesh">
+    <material>Gazebo/White</material>
+  </gazebo>
+  <gazebo reference="upper_base_mesh">
+    <material>Gazebo/White</material>
+  </gazebo>
+  <gazebo reference="neck_mesh">
+    <material>Gazebo/White</material>
+  </gazebo>
+  <gazebo reference="base_mesh_link"/>
+  <gazebo reference="base_mesh_joint"/>
+
+  <gazebo reference="head_mesh">
+    <material>Gazebo/White</material>
+  </gazebo>
+  <gazebo reference="visor_mesh">
+    <material>Gazebo/Black</material>
+  </gazebo>
+
+  <gazebo reference="neck_joint"/>
+  <gazebo reference="pan_joint"/>
+
+  <gazebo reference="tilt_joint"/>
+
+  <gazebo reference="left_wheel_link">
+    <mu1>100.0</mu1>
+    <mu2>10.0</mu2>
+    <kp>1000000.0</kp>
+    <kd>0.1</kd>
+    <max_vel>100</max_vel>
+    <min_depth>0.001</min_depth>
+    <material>Gazebo/Black</material>
+  </gazebo>
+
+  <gazebo reference="right_wheel_link">
+    <mu1>100.0</mu1>
+    <mu2>10.0</mu2>
+    <kp>1000000.0</kp>
+    <kd>0.1</kd>
+    <max_vel>100</max_vel>
+    <min_depth>0.001</min_depth>
+    <material>Gazebo/Black</material>
+  </gazebo>
+
+  <gazebo reference="left_wheel_mount_link"/>
+  <gazebo reference="right_wheel_mount_link"/>
+  <gazebo reference="left_wheel_joint"/>
+  <gazebo reference="right_wheel_joint"/>
+
+  <gazebo reference="left_caster">
+    <mu1>0.0</mu1>
+    <mu2>0.0</mu2>
+    <max_vel>100</max_vel>
+    <min_depth>0.0</min_depth>
+    <material>Gazebo/Black</material>
+  </gazebo>
+
+  <gazebo reference="right_caster">
+    <mu1>0.0</mu1>
+    <mu2>0.0</mu2>
+    <max_vel>100</max_vel>
+    <min_depth>0.0</min_depth>
+    <material>Gazebo/Black</material>
+  </gazebo>
+
+  <gazebo reference="body_plate_link"/>
+  <gazebo reference="lidar_plate_link"/>
+
+  <gazebo reference="lidar1_base_link"/>
+  <gazebo reference="lidar2_base_link"/>
+  <gazebo reference="lidar1_base_joint"/>
+  <gazebo reference="lidar2_base_joint"/>
+  <gazebo reference="lidar1_joint"/>
+  <gazebo reference="lidar2_joint"/>
+
+  <gazebo reference="camera_mount_link"/>
+  <gazebo reference="camera_mount_joint"/>
+
+  <gazebo reference="respeaker_link"/>
+  <gazebo reference="respeaker_joint"/>
+
+  <gazebo reference="head_speaker_link">
+    <material>Gazebo/White</material>
+  </gazebo>
+  <gazebo reference="head_speaker_joint"/>
+  <gazebo reference="base_speaker_link">
+    <material>Gazebo/White</material>
+  </gazebo>
+  <gazebo reference="base_speaker_joint"/>
+
+  <gazebo reference="respeaker_mic_0_link"/>
+  <gazebo reference="respeaker_mic_0_joint"/>
+  <gazebo reference="respeaker_mic_1_link"/>
+  <gazebo reference="respeaker_mic_1_joint"/>
+  <gazebo reference="respeaker_mic_2_link"/>
+  <gazebo reference="respeaker_mic_2_joint"/>
+  <gazebo reference="respeaker_mic_3_link"/>
+  <gazebo reference="respeaker_mic_3_joint"/>
+
+  <gazebo reference="imu_head_link"/>
+  <gazebo reference="imu_main_link"/>
+  <gazebo reference="imu_base_mtr_link"/>
+  <gazebo reference="head_imu_joint"/>
+  <gazebo reference="main_imu_joint"/>
+  <gazebo reference="base_mtr_imu_joint"/>
+
+  <gazebo>
+    <plugin filename="ignition-gazebo-joint-state-publisher-system"
+            name="gz::sim::systems::JointStatePublisher">
+      <topic>quori_joint_states</topic>
+      <joint_name>left_wheel_joint</joint_name>
+      <joint_name>right_wheel_joint</joint_name>
+      <joint_name>twist_joint</joint_name>
+    </plugin>
+
+    <plugin filename="ignition-gazebo-joint-state-publisher-system"
+            name="gz::sim::systems::JointStatePublisher">
+      <topic>head_joint_states</topic>
+      <joint_name>neck_joint</joint_name>
+      <joint_name>pan_joint</joint_name>
+      <joint_name>tilt_joint</joint_name>
+    </plugin>
+
+    <plugin filename="ignition-gazebo-joint-controller-system"
+            name="gz::sim::systems::JointController">
+      <joint_name>twist_joint</joint_name>
+      <initial_velocity>0.0</initial_velocity>
+      <topic>twist_joint_vel_cmd</topic>
+    </plugin>
+
+    <plugin filename="ignition-gazebo-diff-drive-system"
+            name="gz::sim::systems::DiffDrive">
+      <left_joint>left_wheel_joint</left_joint>
+      <right_joint>right_wheel_joint</right_joint>
+      <wheel_separation>0.323</wheel_separation>
+      <wheel_radius>0.065</wheel_radius>
+      <topic>cmd_vel</topic>
+      <odom_topic>odom</odom_topic>
+      <frame_id>odom</frame_id>
+      <child_frame_id>base_footprint</child_frame_id>
+      <min_velocity>-0.6</min_velocity>
+      <max_velocity>0.6</max_velocity>
+      <min_acceleration>-0.4</min_acceleration>
+      <max_acceleration>0.4</max_acceleration>
+    </plugin>
+
+    <plugin filename="ignition-gazebo-joint-position-controller-system"
+            name="gz::sim::systems::JointPositionController">
+      <joint_name>neck_joint</joint_name>
+      <initial_position>0.0</initial_position>
+      <topic>neck_joint_pos</topic>
+      <p_gain>500</p_gain>
+      <i_gain>200</i_gain>
+      <d_gain>50</d_gain>
+    </plugin>
+
+    <plugin filename="ignition-gazebo-joint-position-controller-system"
+            name="gz::sim::systems::JointPositionController">
+      <joint_name>pan_joint</joint_name>
+      <initial_position>0.0</initial_position>
+      <topic>pan_joint_pos</topic>
+      <p_gain>5</p_gain>
+      <i_gain>10</i_gain>
+      <d_gain>1</d_gain>
+    </plugin>
+
+    <plugin filename="ignition-gazebo-joint-position-controller-system"
+            name="gz::sim::systems::JointPositionController">
+      <joint_name>tilt_joint</joint_name>
+      <initial_position>0.0</initial_position>
+      <topic>tilt_joint_pos</topic>
+      <p_gain>5</p_gain>
+      <i_gain>1</i_gain>
+      <d_gain>1</d_gain>
+    </plugin>
+  </gazebo>
+
+  <!-- LiDAR 1 -->
+  <gazebo reference="lidar1_link">
+    <material>Gazebo/Blue</material>
+    <sensor name="lidar1" type="gpu_lidar">
+      <always_on>true</always_on>
+      <visualize>true</visualize>
+      <pose>0.0 0.0 0.0 0 0 0</pose>
+      <update_rate>10</update_rate>
+      <topic>lidar1/scan</topic>
+      <gz_frame_id>lidar1_link</gz_frame_id>
+      <lidar>
+        <scan>
+          <horizontal>
+            <samples>800</samples>
+            <resolution>1.0</resolution>
+            <min_angle>-0.7853981633974483</min_angle>
+            <max_angle>3.9269908169872415</max_angle>
+          </horizontal>
+        </scan>
+        <range>
+          <min>0.2</min>
+          <max>12.0</max>
+        </range>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.02</stddev>
+        </noise>
+      </lidar>
+    </sensor>
+  </gazebo>
+
+  <!-- LiDAR 2 -->
+  <gazebo reference="lidar2_link">
+    <material>Gazebo/Blue</material>
+    <sensor name="lidar2" type="gpu_lidar">
+      <always_on>true</always_on>
+      <visualize>true</visualize>
+      <pose>0.0 0.0 0.0 0 0 0</pose>
+      <update_rate>5</update_rate>
+      <topic>lidar2/scan</topic>
+      <gz_frame_id>lidar2_link</gz_frame_id>
+      <lidar>
+        <scan>
+          <horizontal>
+            <samples>800</samples>
+            <resolution>1.0</resolution>
+            <min_angle>-3.9269908169872415</min_angle>
+            <max_angle>0.7853981633974483</max_angle>
+          </horizontal>
+        </scan>
+        <range>
+          <min>0.2</min>
+          <max>12.0</max>
+        </range>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.02</stddev>
+        </noise>
+      </lidar>
+    </sensor>
+  </gazebo>
+
+  <!-- Head IMU -->
+  <gazebo reference="imu_head_link">
+    <material>Gazebo/Yellow</material>
+    <sensor name="imu_head" type="imu">
+      <always_on>true</always_on>
+      <update_rate>100</update_rate>
+      <topic>imu_head_raw</topic>
+      <gz_frame_id>imu_head_link</gz_frame_id>
+    </sensor>
+  </gazebo>
+
+  <!-- Main IMU -->
+  <gazebo reference="imu_main_link">
+    <material>Gazebo/Yellow</material>
+    <sensor name="imu_main" type="imu">
+      <always_on>true</always_on>
+      <update_rate>100</update_rate>
+      <topic>imu_main_raw</topic>
+      <gz_frame_id>imu_main_link</gz_frame_id>
+    </sensor>
+  </gazebo>
+
+  <!-- Base motor IMU -->
+  <gazebo reference="imu_base_mtr_link">
+    <material>Gazebo/Yellow</material>
+    <sensor name="imu_base_mtr" type="imu">
+      <always_on>true</always_on>
+      <update_rate>100</update_rate>
+      <topic>imu_base_mtr_raw</topic>
+      <gz_frame_id>imu_base_mtr_link</gz_frame_id>
+    </sensor>
+  </gazebo>
+
+  <!-- Depth camera -->
+  <gazebo reference="camera_mount_link">
+    <sensor name="depth_camera" type="depth_camera">
+      <always_on>true</always_on>
+      <visualize>true</visualize>
+      <topic>camera/depth/image_raw</topic>
+      <gz_frame_id>camera_mount_link</gz_frame_id>
+      <update_rate>15</update_rate>
+      <camera name="depth_camera">
+        <horizontal_fov>1.085595</horizontal_fov>
+        <image>
+          <width>1280</width>
+          <height>960</height>
+          <format>R_FLOAT32</format>
+        </image>
+        <clip>
+          <near>0.03</near>
+          <far>1000</far>
+        </clip>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.007</stddev>
+        </noise>
+      </camera>
+    </sensor>
+
+    <sensor name="color_camera" type="camera">
+      <always_on>true</always_on>
+      <visualize>true</visualize>
+      <topic>camera/color/image_raw</topic>
+      <gz_frame_id>camera_mount_link</gz_frame_id>
+      <update_rate>15</update_rate>
+      <camera name="color_camera">
+        <horizontal_fov>1.085595</horizontal_fov>
+        <image>
+          <width>1280</width>
+          <height>960</height>
+        </image>
+        <clip>
+          <near>0.03</near>
+          <far>1000</far>
+        </clip>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.007</stddev>
+        </noise>
+      </camera>
+    </sensor>
+  </gazebo>
+
+</robot>

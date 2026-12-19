@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>social_robot_face_vizij</name>
+  <version>0.1.0</version>
+  <description>Generalized Vizij face bridge for social_robot_interfaces</description>
+  <maintainer email="jrw@fandm.edu">Willie Wilson</maintainer>
+  <license>MIT</license>
+
+  <url type="website">https://fandm-cares.github.io</url>
+  <author email="jrw@fandm.edu">Willie Wilson</author>
+  <author email="mmealey@fandm.edu">Maddie Mealey</author>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>social_robot_interfaces</exec_depend>
+  <exec_depend>example_action_scripts</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

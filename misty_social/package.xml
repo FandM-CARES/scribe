@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>misty_social</name>
+  <version>0.1.0</version>
+  <description>Misty II implementation of the /social_robot/* interface (real and Gazebo backends), plus URDF and launch files</description>
+  <maintainer email="jrw@fandm.edu">Willie Wilson</maintainer>
+  <license>MIT</license>
+
+  <url type="website">https://fandm-cares.github.io</url>
+  <author email="jrw@fandm.edu">Willie Wilson</author>
+  <author email="mmealey@fandm.edu">Maddie Mealey</author>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+
+  <depend>social_robot_interfaces</depend>
+  <exec_depend>social_robot_face_vizij</exec_depend>
+  <exec_depend>example_action_scripts</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+
+  <exec_depend>urdf</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>joint_state_publisher</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>python3-requests</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

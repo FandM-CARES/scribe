@@ -1,0 +1,11 @@
+{
+  "intent": "surprised",
+  "description": "Show a surprised reaction",
+  "actionList": [
+    {"name": "SetEyes", "args": ["surprised"]},
+    {"name": "Pause", "args": ["500"]},
+    {"name": "SayText", "args": ["Oh wow!"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "SetEyes", "args": ["neutral"]}
+  ]
+}

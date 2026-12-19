@@ -1,0 +1,4 @@
+int32 milliseconds
+---
+bool success
+string message

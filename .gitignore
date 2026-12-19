@@ -1,0 +1,17 @@
+__pycache__/
+build/
+install/
+log/
+quori2_ros/
+naoqi_driver2/
+libqi/
+libqicore/
+naoqi_bridge_msgs2/
+diagnostics/
+rosbridge_suite/
+
+# evaluation_corpus pipeline inputs and intermediate outputs
+evaluation_corpus/testcenter.html
+evaluation_corpus/testcenter_parsed.json
+evaluation_corpus/corpus_canonical.json
+evaluation_corpus/corpus_rebuilt.json

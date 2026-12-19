@@ -1,0 +1,9 @@
+# Goal: name of the direction to look
+string direction  # up, down, upper_right, upper_left, left, right, down_left, down_right
+---
+# Result
+bool success
+string message
+---
+# Feedback
+float32 progress

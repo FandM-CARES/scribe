@@ -1,0 +1,1092 @@
+<?xml version="1.0"?>
+<robot name="quori">
+
+  <material name="White">
+    <color rgba="0.95 0.95 0.95 1.0"/>
+  </material>
+  <material name="Gray">
+    <color rgba="0.3 0.3 0.3 1.0"/>
+  </material>
+  <material name="DarkGray">
+    <color rgba="0.25 0.25 0.25 1.0"/>
+  </material>
+  <material name="Black">
+    <color rgba="0.0 0.0 0.0 1.0"/>
+  </material>
+  <material name="Blue">
+    <color rgba="0.0 0.0 1.0 1.0"/>
+  </material>
+  <material name="Yellow">
+    <color rgba="1.0 1.0 0.0 1.0"/>
+  </material>
+  <material name="Orange">
+    <color rgba="1.0 0.644 0.0 1.0"/>
+  </material>
+  <material name="Hidden">
+    <color rgba="0.5 0.5 0.5 0.0"/>
+  </material>
+
+  <!-- ================================================================ -->
+  <!-- BASE FRAME                                                       -->
+  <!-- base_footprint at ground, base_link at half base height          -->
+  <!-- Real Quori: base r=0.24, h=0.20                                  -->
+  <!-- ================================================================ -->
+
+  <link name="base_footprint"/>
+
+  <link name="base_link">
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.001" ixy="0.0" ixz="0.0" iyy="0.001" iyz="0.0" izz="0.001"/>
+    </inertial>
+  </link>
+
+  <joint name="base_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0.0 0.0 0.100" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- DIFFERENTIAL DRIVE BASE                                          -->
+  <!-- ================================================================ -->
+
+  <link name="diff_base_link">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.240" length="0.200"/>
+      </geometry>
+      <material name="DarkGray"/>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.240" length="0.200"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <mass value="15.0"/>
+      <inertia ixx="0.078" ixy="0.0" ixz="0.0" iyy="0.078" iyz="0.0" izz="0.147"/>
+    </inertial>
+  </link>
+
+  <joint name="twist_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="diff_base_link"/>
+    <axis xyz="0 0 -1"/>
+    <dynamics friction="0.05" damping="0.001"/>
+    <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- TWIST OFFSET (body yaw compensation)                             -->
+  <!-- ================================================================ -->
+
+  <link name="twist_offset_link">
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.001" ixy="0.0" ixz="0.0" iyy="0.001" iyz="0.0" izz="0.001"/>
+    </inertial>
+  </link>
+
+  <joint name="twist_offset_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="twist_offset_link"/>
+    <axis xyz="0 0 1"/>
+    <dynamics friction="100.0" damping="100.0"/>
+    <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- BODY PLATE (internal structure, invisible)                       -->
+  <!-- ================================================================ -->
+
+  <link name="body_plate_link">
+    <visual>
+      <origin xyz="0.0 0.0 0.025" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.100" length="0.050"/>
+      </geometry>
+      <material name="Hidden"/>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.025" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.100" length="0.050"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0 0.0 0.025" rpy="0 0 0"/>
+      <mass value="3.0"/>
+      <inertia ixx="0.030" ixy="0.0" ixz="0.0" iyy="0.030" iyz="0.0" izz="0.030"/>
+    </inertial>
+  </link>
+
+  <joint name="body_plate_joint" type="fixed">
+    <parent link="twist_offset_link"/>
+    <child link="body_plate_link"/>
+    <origin xyz="0.0 0.0 0.050" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- TORSO BODY PANELS (primitive approximations of DAE meshes)       -->
+  <!-- Tapered cylinders from base top to neck                          -->
+  <!-- Real Quori: body_upper is ~0.55m tall, narrower than base        -->
+  <!-- ================================================================ -->
+
+  <link name="base_mesh_link"/>
+
+  <joint name="base_mesh_joint" type="fixed">
+    <parent link="twist_offset_link"/>
+    <child link="base_mesh_link"/>
+    <origin xyz="0.0 0.0 0.150" rpy="0 0 1.570796"/>
+  </joint>
+
+  <!-- Upper base band: sits just above the base cylinder -->
+  <link name="upper_base_mesh">
+    <visual>
+      <origin xyz="0.0 0.0 0.025" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.220" length="0.050"/>
+      </geometry>
+      <material name="Gray"/>
+    </visual>
+  </link>
+
+  <joint name="upper_base_mesh_joint" type="fixed">
+    <parent link="base_mesh_link"/>
+    <child link="upper_base_mesh"/>
+  </joint>
+
+  <!-- Bucket section: main lower body panel -->
+  <link name="bucket_mesh">
+    <visual>
+      <origin xyz="0.0 0.0 0.140" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.210" length="0.180"/>
+      </geometry>
+      <material name="Gray"/>
+    </visual>
+  </link>
+
+  <joint name="bucket_mesh_joint" type="fixed">
+    <parent link="base_mesh_link"/>
+    <child link="bucket_mesh"/>
+  </joint>
+
+  <!-- Skirt band -->
+  <link name="skirt_mesh">
+    <visual>
+      <origin xyz="0.0 0.0 0.280" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.200" length="0.050"/>
+      </geometry>
+      <material name="Gray"/>
+    </visual>
+  </link>
+
+  <joint name="skirt_mesh_joint" type="fixed">
+    <parent link="base_mesh_link"/>
+    <child link="skirt_mesh"/>
+  </joint>
+
+  <!-- Main torso panel -->
+  <link name="torso_mesh">
+    <visual>
+      <origin xyz="0.0 0.0 0.480" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.170" length="0.300"/>
+      </geometry>
+      <material name="Gray"/>
+    </visual>
+  </link>
+
+  <joint name="torso_mesh_joint" type="fixed">
+    <parent link="base_mesh_link"/>
+    <child link="torso_mesh"/>
+  </joint>
+
+  <!-- Neck stalk -->
+  <link name="neck_mesh">
+    <visual>
+      <origin xyz="0.0 0.0 0.700" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.055" length="0.200"/>
+      </geometry>
+      <material name="Gray"/>
+    </visual>
+  </link>
+
+  <joint name="neck_mesh_joint" type="fixed">
+    <parent link="base_mesh_link"/>
+    <child link="neck_mesh"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- LIDAR PLATE                                                      -->
+  <!-- ================================================================ -->
+
+  <link name="lidar_plate_link">
+    <visual>
+      <origin xyz="0.0 0.0 0.0035" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.130" length="0.007"/>
+      </geometry>
+      <material name="Hidden"/>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0035" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.130" length="0.007"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0 0.0 0.0035" rpy="0 0 0"/>
+      <mass value="0.2"/>
+      <inertia ixx="0.001" ixy="0.0" ixz="0.0" iyy="0.001" iyz="0.0" izz="0.001"/>
+    </inertial>
+  </link>
+
+  <joint name="lidar_plate_joint" type="fixed">
+    <parent link="twist_offset_link"/>
+    <child link="lidar_plate_link"/>
+    <origin xyz="0.0 0.0 0.048" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- SPINE (internal structure, connects waist to head)               -->
+  <!-- Real Quori: waist at z=0.348 from base_link, neck at z=0.554     -->
+  <!-- ================================================================ -->
+
+  <link name="spine_link">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.035" length="0.500"/>
+      </geometry>
+      <material name="Hidden"/>
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius="0.035" length="0.500"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="3.0"/>
+      <inertia ixx="0.328" ixy="0.0" ixz="0.0" iyy="0.328" iyz="0.0" izz="0.002"/>
+    </inertial>
+  </link>
+
+  <joint name="spine_joint" type="fixed">
+    <parent link="twist_offset_link"/>
+    <child link="spine_link"/>
+    <origin xyz="0.0 0.0 0.348" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- NECK (prismatic)                                                 -->
+  <!-- ================================================================ -->
+
+  <link name="collar_link">
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.001" ixy="0.0" ixz="0.0" iyy="0.001" iyz="0.0" izz="0.001"/>
+    </inertial>
+  </link>
+
+  <joint name="neck_joint" type="prismatic">
+    <parent link="spine_link"/>
+    <child link="collar_link"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.087" upper="0.087" effort="1000.0" velocity="0.3"/>
+    <dynamics friction="0.01" damping="0.001"/>
+    <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- PAN (neck yaw)                                                   -->
+  <!-- ================================================================ -->
+
+  <link name="neck_link">
+    <visual>
+      <origin xyz="0.03 0.0 0.0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.06 0.120 0.04"/>
+      </geometry>
+      <material name="Hidden"/>
+    </visual>
+    <collision>
+      <origin xyz="0.03 0.0 0.0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.06 0.120 0.04"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.03 0.0 0.0" rpy="0 0 0"/>
+      <mass value="0.3"/>
+      <inertia ixx="0.0005" ixy="0.0" ixz="0.0" iyy="0.0005" iyz="0.0" izz="0.0008"/>
+    </inertial>
+  </link>
+
+  <joint name="pan_joint" type="revolute">
+    <parent link="collar_link"/>
+    <child link="neck_link"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.5708" upper="1.5708" effort="10000.0" velocity="400.0"/>
+    <dynamics friction="0.01" damping="0.001"/>
+    <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- TILT (head pitch)                                                -->
+  <!-- Real Quori: neck at z=0.554 from waist, sphere r=0.11             -->
+  <!-- Total: waist(0.348) + neck(0.554) + sphere_z(0.085) = 0.987m    -->
+  <!-- With base_link at z=0.100: head sphere at z=1.087 from ground    -->
+  <!-- tilt_z = 0.554 + 0.085 = 0.639 (sphere is at origin in head)     -->
+  <!-- ================================================================ -->
+
+  <link name="head_link">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.110"/>
+      </geometry>
+      <material name="White"/>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="0.110 0.200 0.150"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="1.0"/>
+      <inertia ixx="0.004" ixy="0.0" ixz="0.0" iyy="0.001" iyz="0.0" izz="0.003"/>
+    </inertial>
+  </link>
+
+  <joint name="tilt_joint" type="revolute">
+    <parent link="neck_link"/>
+    <child link="head_link"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-0.7854" upper="0.7854" effort="10000.0" velocity="400.0"/>
+    <dynamics friction="0.01" damping="0.001"/>
+    <origin xyz="0.148 0.0 0.639" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Helmet visual (approximation of DAE helmet mesh) -->
+  <link name="helmet_mesh">
+    <visual>
+      <origin xyz="0.0 0.0 0.120" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.130" length="0.220"/>
+      </geometry>
+      <material name="Gray"/>
+    </visual>
+  </link>
+
+  <joint name="helmet_mesh_joint" type="fixed">
+    <parent link="head_link"/>
+    <child link="helmet_mesh"/>
+    <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- WHEELS                                                           -->
+  <!-- Wheel center at ground level + radius (r=0.13)                   -->
+  <!-- diff_base_link at z=0.100 from ground, so mount z=0.030          -->
+  <!-- ================================================================ -->
+
+  <link name="left_wheel_mount_link">
+    <inertial>
+      <mass value="0.01"/>
+      <inertia ixx="1e-6" ixy="0.0" ixz="0.0" iyy="1e-6" iyz="0.0" izz="1e-6"/>
+    </inertial>
+  </link>
+
+  <joint name="left_wheel_mount_joint" type="fixed">
+    <parent link="diff_base_link"/>
+    <child link="left_wheel_mount_link"/>
+    <origin xyz="-0.117935 0.1615 0.030" rpy="0 0 0"/>
+  </joint>
+
+  <link name="left_wheel_link">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="1.5708 0.0 0.0"/>
+      <geometry>
+        <cylinder radius="0.130" length="0.060"/>
+      </geometry>
+      <material name="Gray"/>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="1.5708 0.0 0.0"/>
+      <geometry>
+        <cylinder radius="0.130" length="0.060"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0 0.0 0.0" rpy="1.5708 0.0 0.0"/>
+      <mass value="0.25"/>
+      <inertia ixx="0.0005" ixy="0.0" ixz="0.0" iyy="0.0005" iyz="0.0" izz="0.0005"/>
+    </inertial>
+  </link>
+
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="left_wheel_mount_link"/>
+    <child link="left_wheel_link"/>
+    <axis xyz="0 1 0"/>
+    <dynamics friction="0.5" damping="0.1"/>
+    <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+  </joint>
+
+  <link name="right_wheel_mount_link">
+    <inertial>
+      <mass value="0.01"/>
+      <inertia ixx="1e-6" ixy="0.0" ixz="0.0" iyy="1e-6" iyz="0.0" izz="1e-6"/>
+    </inertial>
+  </link>
+
+  <joint name="right_wheel_mount_joint" type="fixed">
+    <parent link="diff_base_link"/>
+    <child link="right_wheel_mount_link"/>
+    <origin xyz="-0.117935 -0.1615 0.030" rpy="0 0 0"/>
+  </joint>
+
+  <link name="right_wheel_link">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="1.5708 0.0 0.0"/>
+      <geometry>
+        <cylinder radius="0.130" length="0.060"/>
+      </geometry>
+      <material name="Gray"/>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="1.5708 0.0 0.0"/>
+      <geometry>
+        <cylinder radius="0.130" length="0.060"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0 0.0 0.0" rpy="1.5708 0.0 0.0"/>
+      <mass value="0.25"/>
+      <inertia ixx="0.0005" ixy="0.0" ixz="0.0" iyy="0.0005" iyz="0.0" izz="0.0005"/>
+    </inertial>
+  </link>
+
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="right_wheel_mount_link"/>
+    <child link="right_wheel_link"/>
+    <axis xyz="0 1 0"/>
+    <dynamics friction="0.5" damping="0.1"/>
+    <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- CASTER WHEELS                                                    -->
+  <!-- Caster radius=0.076, mount z = 0.076 - 0.100 = -0.024            -->
+  <!-- ================================================================ -->
+
+  <link name="left_caster">
+    <visual>
+      <geometry>
+         <sphere radius="0.0762"/>
+       </geometry>
+       <material name="Black"/>
+     </visual>
+     <collision>
+       <geometry>
+         <sphere radius="0.0762"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="left_caster_joint" type="fixed">
+    <parent link="diff_base_link"/>
+    <child link="left_caster"/>
+    <origin xyz="0.16746 0.115 -0.024" rpy="0 0 0"/>
+  </joint>
+
+  <link name="right_caster">
+    <visual>
+      <geometry>
+         <sphere radius="0.0762"/>
+       </geometry>
+       <material name="Black"/>
+     </visual>
+     <collision>
+       <geometry>
+         <sphere radius="0.0762"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="right_caster_joint" type="fixed">
+    <parent link="diff_base_link"/>
+    <child link="right_caster"/>
+    <origin xyz="0.16746 -0.115 -0.024" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- LIDARS                                                           -->
+  <!-- ================================================================ -->
+
+  <link name="lidar1_base_link">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.059 0.0600 0.0758"/>
+      </geometry>
+      <material name="Hidden"/>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.059 0.0600 0.0758"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <mass value="0.15"/>
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="lidar1_base_joint" type="fixed">
+    <parent link="lidar_plate_link"/>
+    <child link="lidar1_base_link"/>
+    <origin xyz="0.0775 0.0 0.0035" rpy="0 0 0"/>
+  </joint>
+
+  <link name="lidar1_link"/>
+
+  <joint name="lidar1_joint" type="fixed">
+    <parent link="lidar1_base_link"/>
+    <child link="lidar1_link"/>
+    <origin xyz="0.0 0.0 0.031" rpy="0 0 -1.570796"/>
+  </joint>
+
+  <link name="lidar2_base_link">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.059 0.0600 0.0758"/>
+      </geometry>
+      <material name="Hidden"/>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.059 0.0600 0.0758"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <mass value="0.15"/>
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="lidar2_base_joint" type="fixed">
+    <parent link="lidar_plate_link"/>
+    <child link="lidar2_base_link"/>
+    <origin xyz="-0.0775 0.0 0.0035" rpy="0 0 0"/>
+  </joint>
+
+  <link name="lidar2_link"/>
+
+  <joint name="lidar2_joint" type="fixed">
+    <parent link="lidar2_base_link"/>
+    <child link="lidar2_link"/>
+    <origin xyz="0.0 0.0 0.031" rpy="0 0 -1.570796"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- CAMERA MOUNT                                                     -->
+  <!-- Real Quori: camera at (0.055, 0, 0.21) from head_link            -->
+  <!-- Sphere offset is 0.085, so camera is 0.125 above sphere center   -->
+  <!-- ================================================================ -->
+
+  <link name="camera_mount_link">
+    <inertial>
+      <mass value="0.01"/>
+      <inertia ixx="1e-6" ixy="0.0" ixz="0.0" iyy="1e-6" iyz="0.0" izz="1e-6"/>
+    </inertial>
+  </link>
+
+  <joint name="camera_mount_joint" type="fixed">
+    <parent link="head_link"/>
+    <child link="camera_mount_link"/>
+    <origin xyz="0.055 0.0 0.125" rpy="0 0.0 0"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- IMUS                                                             -->
+  <!-- ================================================================ -->
+
+  <link name="imu_head_link">
+    <visual>
+      <geometry>
+        <box size="0.02 0.02 0.005"/>
+      </geometry>
+      <material name="Yellow"/>
+    </visual>
+    <inertial>
+      <mass value="0.01"/>
+      <inertia ixx="1e-6" ixy="0.0" ixz="0.0" iyy="1e-6" iyz="0.0" izz="1e-6"/>
+    </inertial>
+  </link>
+
+  <joint name="head_imu_joint" type="fixed">
+    <parent link="head_link"/>
+    <child link="imu_head_link"/>
+    <origin xyz="0.052 0.0 0.045" rpy="0 1.5708 0"/>
+  </joint>
+
+  <link name="imu_main_link">
+    <visual>
+      <geometry>
+        <box size="0.02 0.02 0.005"/>
+      </geometry>
+      <material name="Yellow"/>
+    </visual>
+    <inertial>
+      <mass value="0.01"/>
+      <inertia ixx="1e-6" ixy="0.0" ixz="0.0" iyy="1e-6" iyz="0.0" izz="1e-6"/>
+    </inertial>
+  </link>
+
+  <joint name="main_imu_joint" type="fixed">
+    <parent link="body_plate_link"/>
+    <child link="imu_main_link"/>
+    <origin xyz="-0.06 -0.06 0.015" rpy="0 0 0"/>
+  </joint>
+
+  <link name="imu_base_mtr_link">
+    <visual>
+      <geometry>
+        <box size="0.02 0.02 0.005"/>
+      </geometry>
+      <material name="Yellow"/>
+    </visual>
+    <inertial>
+      <mass value="0.01"/>
+      <inertia ixx="1e-6" ixy="0.0" ixz="0.0" iyy="1e-6" iyz="0.0" izz="1e-6"/>
+    </inertial>
+  </link>
+
+  <joint name="base_mtr_imu_joint" type="fixed">
+    <parent link="diff_base_link"/>
+    <child link="imu_base_mtr_link"/>
+    <origin xyz="-0.06 0.06 0.04" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- SPEAKERS                                                        -->
+  <!-- ================================================================ -->
+
+  <link name="head_speaker_link">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.02" length="0.01"/>
+      </geometry>
+      <material name="Hidden"/>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.02" length="0.01"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.05"/>
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="head_speaker_joint" type="fixed">
+    <parent link="head_link"/>
+    <child link="head_speaker_link"/>
+    <origin xyz="0.052 0.06 0.04" rpy="0 1.5708 3.14159"/>
+  </joint>
+
+  <link name="base_speaker_link">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.03" length="0.06"/>
+      </geometry>
+      <material name="Hidden"/>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.03" length="0.06"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.0005" ixy="0.0" ixz="0.0" iyy="0.0005" iyz="0.0" izz="0.0005"/>
+    </inertial>
+  </link>
+
+  <joint name="base_speaker_joint" type="fixed">
+    <parent link="body_plate_link"/>
+    <child link="base_speaker_link"/>
+    <origin xyz="0.05 0.06 0.035" rpy="0 0 0"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- RESPEAKER MIC ARRAY                                              -->
+  <!-- ================================================================ -->
+
+  <link name="respeaker_link">
+    <inertial>
+      <mass value="0.01"/>
+      <inertia ixx="1e-6" ixy="0.0" ixz="0.0" iyy="1e-6" iyz="0.0" izz="1e-6"/>
+    </inertial>
+  </link>
+
+  <joint name="respeaker_joint" type="fixed">
+    <parent link="twist_offset_link"/>
+    <child link="respeaker_link"/>
+    <origin xyz="0.07 0.0 0.850" rpy="0 0 0.7854"/>
+  </joint>
+
+  <!-- ================================================================ -->
+  <!-- GAZEBO EXTENSIONS                                                -->
+  <!-- ================================================================ -->
+
+  <gazebo reference="base_footprint"/>
+  <gazebo reference="base_link"/>
+
+  <gazebo reference="diff_base_link">
+    <material>Gazebo/Gray</material>
+  </gazebo>
+
+  <gazebo reference="twist_joint"/>
+  <gazebo reference="twist_offset_link"/>
+  <gazebo reference="twist_offset_joint"/>
+
+  <gazebo reference="spine_link">
+    <material>Gazebo/Gray</material>
+  </gazebo>
+
+  <gazebo reference="collar_link"/>
+  <gazebo reference="spine_joint"/>
+
+  <gazebo reference="neck_link">
+    <material>Gazebo/Gray</material>
+  </gazebo>
+
+  <gazebo reference="head_link">
+    <material>Gazebo/White</material>
+  </gazebo>
+
+  <gazebo reference="neck_joint"/>
+  <gazebo reference="pan_joint"/>
+  <gazebo reference="tilt_joint"/>
+
+  <gazebo reference="left_wheel_link">
+    <mu1>100.0</mu1>
+    <mu2>10.0</mu2>
+    <kp>1000000.0</kp>
+    <kd>0.1</kd>
+    <max_vel>100</max_vel>
+    <min_depth>0.001</min_depth>
+    <material>Gazebo/Black</material>
+  </gazebo>
+
+  <gazebo reference="right_wheel_link">
+    <mu1>100.0</mu1>
+    <mu2>10.0</mu2>
+    <kp>1000000.0</kp>
+    <kd>0.1</kd>
+    <max_vel>100</max_vel>
+    <min_depth>0.001</min_depth>
+    <material>Gazebo/Black</material>
+  </gazebo>
+
+  <gazebo reference="left_wheel_mount_link"/>
+  <gazebo reference="right_wheel_mount_link"/>
+  <gazebo reference="left_wheel_joint"/>
+  <gazebo reference="right_wheel_joint"/>
+
+  <gazebo reference="left_caster">
+    <mu1>0.0</mu1>
+    <mu2>0.0</mu2>
+    <max_vel>100</max_vel>
+    <min_depth>0.0</min_depth>
+    <material>Gazebo/Black</material>
+  </gazebo>
+
+  <gazebo reference="right_caster">
+    <mu1>0.0</mu1>
+    <mu2>0.0</mu2>
+    <max_vel>100</max_vel>
+    <min_depth>0.0</min_depth>
+    <material>Gazebo/Black</material>
+  </gazebo>
+
+  <gazebo reference="left_caster_joint"/>
+  <gazebo reference="right_caster_joint"/>
+
+  <gazebo reference="lidar1_base_link"/>
+  <gazebo reference="lidar2_base_link"/>
+  <gazebo reference="lidar1_base_joint"/>
+  <gazebo reference="lidar2_base_joint"/>
+  <gazebo reference="lidar1_joint"/>
+  <gazebo reference="lidar2_joint"/>
+
+  <gazebo reference="imu_head_link">
+    <material>Gazebo/Yellow</material>
+  </gazebo>
+
+  <gazebo reference="imu_main_link">
+    <material>Gazebo/Yellow</material>
+  </gazebo>
+
+  <gazebo reference="imu_base_mtr_link">
+    <material>Gazebo/Yellow</material>
+  </gazebo>
+
+  <gazebo reference="camera_mount_link"/>
+  <gazebo reference="camera_mount_joint"/>
+
+  <gazebo reference="respeaker_link"/>
+  <gazebo reference="respeaker_joint"/>
+
+  <gazebo reference="head_speaker_link"/>
+  <gazebo reference="head_speaker_joint"/>
+  <gazebo reference="base_speaker_link"/>
+  <gazebo reference="base_speaker_joint"/>
+
+  <!-- Gazebo plugins -->
+  <gazebo>
+    <plugin
+      filename="gz-sim-joint-state-publisher-system"
+      name="gz::sim::systems::JointStatePublisher">
+      <topic>quori_joint_states</topic>
+      <joint_name>left_wheel_joint</joint_name>
+      <joint_name>right_wheel_joint</joint_name>
+      <joint_name>twist_joint</joint_name>
+    </plugin>
+
+    <plugin
+      filename="gz-sim-joint-state-publisher-system"
+      name="gz::sim::systems::JointStatePublisher">
+      <topic>head_joint_states</topic>
+      <joint_name>neck_joint</joint_name>
+      <joint_name>tilt_joint</joint_name>
+      <joint_name>pan_joint</joint_name>
+    </plugin>
+
+    <plugin
+      filename="gz-sim-joint-controller-system"
+      name="gz::sim::systems::JointController">
+      <joint_name>twist_joint</joint_name>
+      <initial_velocity>0.0</initial_velocity>
+      <topic>twist_joint_vel_cmd</topic>
+    </plugin>
+
+    <plugin
+      filename="gz-sim-joint-controller-system"
+      name="gz::sim::systems::JointController">
+      <joint_name>left_wheel_joint</joint_name>
+      <initial_velocity>0.0</initial_velocity>
+      <topic>left_wheel_joint_vel_cmd</topic>
+    </plugin>
+
+    <plugin
+      filename="gz-sim-joint-controller-system"
+      name="gz::sim::systems::JointController">
+      <joint_name>right_wheel_joint</joint_name>
+      <initial_velocity>0.0</initial_velocity>
+      <topic>right_wheel_joint_vel_cmd</topic>
+    </plugin>
+
+    <plugin
+      filename="gz-sim-joint-position-controller-system"
+      name="gz::sim::systems::JointPositionController">
+      <joint_name>neck_joint</joint_name>
+      <initial_position>0.0</initial_position>
+      <topic>neck_joint_pos</topic>
+      <p_gain>500</p_gain>
+      <i_gain>200</i_gain>
+      <d_gain>50</d_gain>
+    </plugin>
+
+    <plugin
+      filename="gz-sim-joint-position-controller-system"
+      name="gz::sim::systems::JointPositionController">
+      <joint_name>pan_joint</joint_name>
+      <initial_position>0.0</initial_position>
+      <topic>pan_joint_pos</topic>
+      <p_gain>5</p_gain>
+      <i_gain>10</i_gain>
+      <d_gain>1</d_gain>
+    </plugin>
+
+    <plugin
+      filename="gz-sim-joint-position-controller-system"
+      name="gz::sim::systems::JointPositionController">
+      <joint_name>tilt_joint</joint_name>
+      <initial_position>0.0</initial_position>
+      <topic>tilt_joint_pos</topic>
+      <p_gain>5</p_gain>
+      <i_gain>1</i_gain>
+      <d_gain>1</d_gain>
+    </plugin>
+  </gazebo>
+
+  <!-- Lidar 1 sensor -->
+  <gazebo reference="lidar1_link">
+    <sensor name="lidar1" type="gpu_lidar">
+      <always_on>true</always_on>
+      <visualize>true</visualize>
+      <pose>0.0 0.0 0.0 0 0 0</pose>
+      <update_rate>10</update_rate>
+      <topic>lidar1/scan</topic>
+      <lidar>
+        <scan>
+          <horizontal>
+            <samples>800</samples>
+            <resolution>1.0</resolution>
+            <min_angle>-0.7854</min_angle>
+            <max_angle>3.9270</max_angle>
+          </horizontal>
+        </scan>
+        <range>
+          <min>0.2</min>
+          <max>12.0</max>
+        </range>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.02</stddev>
+        </noise>
+      </lidar>
+    </sensor>
+  </gazebo>
+
+  <!-- Lidar 2 sensor -->
+  <gazebo reference="lidar2_link">
+    <sensor name="lidar2" type="gpu_lidar">
+      <always_on>true</always_on>
+      <visualize>true</visualize>
+      <pose>0.0 0.0 0.0 0 0 0</pose>
+      <update_rate>5</update_rate>
+      <topic>lidar2/scan</topic>
+      <lidar>
+        <scan>
+          <horizontal>
+            <samples>800</samples>
+            <resolution>1.0</resolution>
+            <min_angle>-3.9270</min_angle>
+            <max_angle>0.7854</max_angle>
+          </horizontal>
+        </scan>
+        <range>
+          <min>0.2</min>
+          <max>12.0</max>
+        </range>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.02</stddev>
+        </noise>
+      </lidar>
+    </sensor>
+  </gazebo>
+
+  <!-- Head IMU sensor -->
+  <gazebo reference="imu_head_link">
+    <material>Gazebo/Yellow</material>
+    <sensor name="imu_head" type="imu">
+      <always_on>true</always_on>
+      <update_rate>100</update_rate>
+      <topic>imu_head_raw</topic>
+    </sensor>
+  </gazebo>
+
+  <!-- Main body IMU sensor -->
+  <gazebo reference="imu_main_link">
+    <material>Gazebo/Yellow</material>
+    <sensor name="imu_main" type="imu">
+      <always_on>true</always_on>
+      <update_rate>100</update_rate>
+      <topic>imu_main_raw</topic>
+    </sensor>
+  </gazebo>
+
+  <!-- Base motor IMU sensor -->
+  <gazebo reference="imu_base_mtr_link">
+    <material>Gazebo/Yellow</material>
+    <sensor name="imu_base_mtr" type="imu">
+      <always_on>true</always_on>
+      <update_rate>100</update_rate>
+      <topic>imu_base_mtr_raw</topic>
+    </sensor>
+  </gazebo>
+
+  <!-- Depth camera -->
+  <gazebo reference="camera_mount_link">
+    <sensor name="depth_camera" type="depth_camera">
+      <always_on>true</always_on>
+      <visualize>true</visualize>
+      <topic>camera/depth/image_raw</topic>
+      <update_rate>15</update_rate>
+      <camera>
+        <horizontal_fov>1.085595</horizontal_fov>
+        <image>
+          <width>1280</width>
+          <height>960</height>
+          <format>R_FLOAT32</format>
+        </image>
+        <clip>
+          <near>0.03</near>
+          <far>1000</far>
+        </clip>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.007</stddev>
+        </noise>
+      </camera>
+    </sensor>
+
+    <sensor name="color_camera" type="camera">
+      <always_on>true</always_on>
+      <visualize>true</visualize>
+      <topic>camera/color/image_raw</topic>
+      <update_rate>15</update_rate>
+      <camera>
+        <horizontal_fov>1.085595</horizontal_fov>
+        <image>
+          <width>1280</width>
+          <height>960</height>
+          <format>R8G8B8</format>
+        </image>
+        <clip>
+          <near>0.03</near>
+          <far>1000</far>
+        </clip>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.007</stddev>
+        </noise>
+      </camera>
+    </sensor>
+  </gazebo>
+
+</robot>

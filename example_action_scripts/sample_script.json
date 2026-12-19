@@ -1,0 +1,12 @@
+{
+  "intent": "Example",
+  "description": "This is an example of looking and speaking",
+  "actionList": [
+    {"name": "LookInDirection", "args": ["center"]},
+    {"name": "SetEyes", "args": ["happy"]},
+    {"name": "SayText", "args": ["Hello, my name is Isabelle."]},
+    {"name": "Pause", "args": ["1500"]},
+    {"name": "SetEyes", "args": ["neutral"]},
+    {"name": "LookInDirection", "args": ["upperRight"]}
+  ]
+}

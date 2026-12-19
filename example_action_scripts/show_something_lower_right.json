@@ -1,0 +1,16 @@
+{
+  "intent": "show_something_lower_right",
+  "description": "Point and look at something to the lower right",
+  "actionList": [
+    {"name": "SetEyes", "args": ["happy"]},
+    {"name": "LookInDirection", "args": ["lowerRight"]},
+    {"name": "Pause", "args": ["500"]},
+    {"name": "PointAt", "args": ["down", "right"]},
+    {"name": "Pause", "args": ["2000"]},
+    {"name": "SayText", "args": ["Check this out!"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "PointAt", "args": ["default", "right"]},
+    {"name": "LookInDirection", "args": ["center"]},
+    {"name": "SetEyes", "args": ["neutral"]}
+  ]
+}

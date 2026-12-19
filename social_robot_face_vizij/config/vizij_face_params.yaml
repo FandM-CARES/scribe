@@ -1,0 +1,4 @@
+/social_robot_face:
+  ros__parameters:
+    ws_uri: "ws://127.0.0.1:9000"
+    emotion_config: ""

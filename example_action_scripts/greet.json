@@ -1,0 +1,14 @@
+{
+  "intent": "greet",
+  "description": "A friendly greeting with pointing",
+  "actionList": [
+    {"name": "SetEyes", "args": ["happy"]},
+    {"name": "LookInDirection", "args": ["center"]},
+    {"name": "SayText", "args": ["Hello! Nice to meet you! How can I help you today?"]},
+    {"name": "Pause", "args": ["500"]},
+    {"name": "PointAt", "args": ["up", "right"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "PointAt", "args": ["default", "right"]},
+    {"name": "SetEyes", "args": ["neutral"]}
+  ]
+}

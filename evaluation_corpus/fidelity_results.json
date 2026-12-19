@@ -1,0 +1,8469 @@
+[
+  {
+    "label": "Arms up",
+    "intent": "Raise both of your arms up.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "both"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "both"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "2000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.19999999999999996,
+    "sim_names_and_args": 0.19999999999999996,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Arms down",
+    "intent": "Lower your arms back down.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "both"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.33333333333333337,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Arms point",
+    "intent": "Point with your arms.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "left",
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "right",
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I can point in many directions!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.09090909090909094,
+    "sim_names_and_args": 0.09090909090909094,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Wave",
+    "intent": "Wave hello with your left arm.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          2000
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "left"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "upperLeft",
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "upperLeft",
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Hello there!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "left"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      }
+    ],
+    "sim_names_only": 0.23076923076923073,
+    "sim_names_and_args": 0.07692307692307687,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Welcome (intro greeting)",
+    "intent": "Warmly welcome someone who just walked in, raising an arm in greeting.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          700
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Hello.  Welcome."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          800
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "left"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Hi there! It is so wonderful to see you today! Welcome!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "right"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.33333333333333337,
+    "sim_names_and_args": 0.16666666666666663,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Intro",
+    "intent": "Introduce yourself as Misty and ask the other person's name.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "My name is Misty. What is your name?"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Hi! My name is Misty. It is so nice to meet you! What is your name?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5,
+    "sim_names_and_args": 0.375,
+    "retries_needed": 1,
+    "still_fallback": false
+  },
+  {
+    "label": "Nice",
+    "intent": "Say it's nice to meet them.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Nice to meet you!"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "It is very nice to meet you!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.33333333333333337,
+    "sim_names_and_args": 0.33333333333333337,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "How r u",
+    "intent": "Ask how they're doing today.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "How are you doing today?"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Hi! I'm Misty. How are you doing today?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.33333333333333337,
+    "sim_names_and_args": 0.33333333333333337,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Great",
+    "intent": "Respond that that's great.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Great."
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "That is great!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4,
+    "sim_names_and_args": 0.4,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Fav Color",
+    "intent": "Ask what their favorite color is.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "What is your favorite color?"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I'm curious, what is your favorite color?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.33333333333333337,
+    "sim_names_and_args": 0.16666666666666663,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Pink",
+    "intent": "Say that your own favorite color is pink.",
+    "gold": [
+      {
+        "name": "SayText",
+        "args": [
+          "Nice, well, my favorite color is pink!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "My favorite color is definitely pink! It is such a bright and cheerful shade, don't you think?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.33333333333333337,
+    "sim_names_and_args": 0.16666666666666663,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Pieces",
+    "intent": "Ask them to look at the colorful pieces on their left, glancing that way yourself first.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "upperLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "upperRight"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you look to the colorful pieces on your left."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Hey, take a look at those colorful pieces over on my left!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4,
+    "sim_names_and_args": 0.09999999999999998,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Triangle",
+    "intent": "Ask them to find you a triangle.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you find me a triangle?"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you help me find a triangle nearby? I really want to see one!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4,
+    "sim_names_and_args": 0.19999999999999996,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "WhatColor",
+    "intent": "Ask what color the triangle is.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you tell me what color the triangle is."
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "What color is that triangle?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.33333333333333337,
+    "sim_names_and_args": 0.16666666666666663,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Thank you",
+    "intent": "Thank them warmly.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "love"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Thank you."
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "300"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Thank you so much! I really appreciate your kindness!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4,
+    "sim_names_and_args": 0.19999999999999996,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Game",
+    "intent": "Ask, cheerfully, if they want to play a little game now.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "upperLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "upperRight"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Do you want to play a little game now?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Hi there! Do you want to play a little game with me now?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.30000000000000004,
+    "sim_names_and_args": 0.19999999999999996,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Simple x [set_A_yellow_square]",
+    "intent": "Ask them, with a curious head tilt, to find you the yellow square.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you find me the yellow square ?"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please help me find the yellow square?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.33333333333333337,
+    "sim_names_and_args": 0.11111111111111116,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Simple x [set_B_red_triangle]",
+    "intent": "Ask them, with a curious head tilt, to find you the red medium triangle.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you find me the red medium triangle ?"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "medium"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please find the red medium triangle for me?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "House",
+    "intent": "Ask them to use the blue piece and the yellow piece to build a house.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Now using the the blue piece and the yellow piece, can you build a house?"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please use the blue piece and the yellow piece to build a house?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "left"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.25,
+    "sim_names_and_args": 0.125,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Paper",
+    "intent": "Ask them to flip over the paper to see the picture, then look back at them.",
+    "gold": [
+      {
+        "name": "SayText",
+        "args": [
+          "Ok now could you flip over that paper to see the picture."
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Please flip over the paper to see the picture."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "2000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.30000000000000004,
+    "sim_names_and_args": 0.19999999999999996,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Complex",
+    "intent": "Tell them to use all the pieces to build something like the picture, glancing at the pieces then back.",
+    "gold": [
+      {
+        "name": "SayText",
+        "args": [
+          "using all of the pieces ,you should build something like the picture!"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Use all the pieces to build something like the picture."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4,
+    "sim_names_and_args": 0.19999999999999996,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Ready",
+    "intent": "Tell them you're here to help and they can begin whenever they're ready.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          " I will be here to help you. You may begin if youre ready."
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Hello! I am here to help you. You can begin whenever you are ready."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.2857142857142857,
+    "sim_names_and_args": 0.2857142857142857,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Thinking",
+    "intent": "Say that you're thinking, happily.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Im thinking."
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I am thinking really hard right now!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.2857142857142857,
+    "sim_names_and_args": 0.1428571428571429,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Help",
+    "intent": "Ask, with a thinking head tilt then a curious one, whether they want any help.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Do you want any help?"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "medium"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Would you like any help with anything today?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      }
+    ],
+    "sim_names_only": 0.625,
+    "sim_names_and_args": 0.375,
+    "retries_needed": 3,
+    "still_fallback": false
+  },
+  {
+    "label": "Picture",
+    "intent": "Ask whether what they built matches the picture, glancing between the picture and them.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          800
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Does that match the picture?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          700
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "right"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Does what you built match the picture you are looking at?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.33333333333333337,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 2,
+    "still_fallback": false
+  },
+  {
+    "label": "Tell me",
+    "intent": "Ask them to tell you about the part they're working on.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Would you like to tell me about what part you are working on here?"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I'm curious! Could you tell me about the part you're working on right now?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.25,
+    "sim_names_and_args": 0.125,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Giveup",
+    "intent": "Ask, after a small head tilt, whether they'd like to give up.",
+    "gold": [
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          900
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Would you like to give up?"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Would you like to give up?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.1428571428571429,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Support",
+    "intent": "Reassure them, after glancing up and down, that you're here if they need help.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "up"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I am here if you need any help."
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "up"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Don't worry, I am here for you. Please let me know if you need any help with anything!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5555555555555556,
+    "sim_names_and_args": 0.33333333333333337,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Slow",
+    "intent": "Apologize, with a scared/embarrassed expression and a head tilt, for being a little slow sometimes.",
+    "gold": [
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Sorry, I am a little slow sometimes"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I'm so sorry for being a little slow sometimes! I'm still learning how to process things quickly."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5,
+    "sim_names_and_args": 0.125,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Nevermind",
+    "intent": "Say never mind, forget what you just said, with a confused head tilt.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Sorry, forget about what  I  just said "
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Never mind, forget what I just said."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5714285714285714,
+    "sim_names_and_args": 0.2857142857142857,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "GoodQ",
+    "intent": "Compliment them, with a head tilt, that that's a really good question.",
+    "gold": [
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Thats a really good question."
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Wow, that is a really good question!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.25,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Welcome (you're welcome response)",
+    "intent": "Respond you're welcome to their thanks, with a small head tilt.",
+    "gold": [
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "You are welcome"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "You're very welcome! Happy to help."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      }
+    ],
+    "sim_names_only": 0.25,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Nod",
+    "intent": "Nod your head up and down to indicate agreement, saying something short and affirmative.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "up"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          200
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Yes"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "up"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I completely agree!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4545454545454546,
+    "sim_names_and_args": 0.18181818181818177,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Shake head",
+    "intent": "Shake your head side to side to indicate disagreement, with a confused expression and a short verbal disagreement.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          100
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          100
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I dont think so"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          100
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "300"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "300"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "300"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "300"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I'm afraid that doesn't sound right to me."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5384615384615384,
+    "sim_names_and_args": 0.23076923076923073,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Mistake",
+    "intent": "Tell them there's a mistake somewhere and ask them to try to find it.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "There is a mistake somewhere, can you try to find it?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Wait, I think there is a mistake somewhere."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you take a look and try to find it?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.36363636363636365,
+    "sim_names_and_args": 0.18181818181818177,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Confirm",
+    "intent": "Look down at their work, then confirm briefly that it looks good, happily.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Good job"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          800
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "That looks really great!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.375,
+    "sim_names_and_args": 0.25,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Encourage",
+    "intent": "Give them an encouraging, believe-in-them message, raising your arms and looking up.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "both"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "love"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I believe in you"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "up"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "up"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "both"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "You have so much potential! I truly believe you can accomplish anything you set your mind to today. Keep going, you are doing a fantastic job!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.2222222222222222,
+    "sim_names_and_args": 0.11111111111111116,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Persist",
+    "intent": "Encourage them, with a head tilt, to keep trying.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          700
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Keep trying, you got this."
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "You're doing great! Keep at it, I know you can do this."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5,
+    "sim_names_and_args": 0.125,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Close",
+    "intent": "Tell them, with a head tilt, that they're so close.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "You are so close."
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "You're so close!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5,
+    "sim_names_and_args": 0.375,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Almost done",
+    "intent": "Tell them happily that they're almost done, raising your arms.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "both"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Nice. You are almost done"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "both"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "You're almost done! Keep it up!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.2222222222222222,
+    "sim_names_and_args": 0.11111111111111116,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Take time",
+    "intent": "Reassure them it's okay to take their time.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Its ok. take your time"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Hey, don't worry about it. It is perfectly okay to take your time."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.25,
+    "sim_names_and_args": 0.125,
+    "retries_needed": 4,
+    "still_fallback": false
+  },
+  {
+    "label": "x looks right [set_A_yellow_square]",
+    "intent": "Glance toward the lower-left, then tell them the yellow square looks like it's in the right spot, with a scared/uncertain head-tilt beat.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The yellow square looks right "
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The yellow square looks like it is in the right spot."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4,
+    "sim_names_and_args": 0.09999999999999998,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "x looks right [set_B_red_triangle]",
+    "intent": "Glance toward the lower-left, then tell them the red medium triangle looks like it's in the right spot, with a scared/uncertain head-tilt beat.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The red medium triangle looks right "
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "medium"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The red medium triangle looks like it's in the right spot."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4,
+    "sim_names_and_args": 0.09999999999999998,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Here phrase",
+    "intent": "Make brief idle small talk with a head tilt to show you're still paying attention.",
+    "gold": [
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "How is it going sew far?"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "It is such a beautiful day today, isn't it?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I really enjoy our time together."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.2727272727272727,
+    "sim_names_and_args": 0.18181818181818177,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Empty phrase",
+    "intent": "Glance side to side, then give a brief neutral acknowledgment like 'I see' or 'okay.'",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I see !"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I see."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      }
+    ],
+    "sim_names_only": 0.6666666666666667,
+    "sim_names_and_args": 0.11111111111111116,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Wow phrase",
+    "intent": "Glance side to side, then react with a short, positive 'wow' or 'cool.'",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Cooooool"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Wow, that is so cool!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.6,
+    "sim_names_and_args": 0.30000000000000004,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Looking Around",
+    "intent": "Glance side to side slowly as if looking around the room, then settle into a curious expression.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "2000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "2000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5,
+    "sim_names_and_args": 0.16666666666666663,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Flat",
+    "intent": "Suggest, with a scared/careful head tilt, that the pieces should be lying flat on the table.",
+    "gold": [
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The pieces should be flat down on the table"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I think those pieces should really be lying flat on the table, just to be safe."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.2857142857142857,
+    "sim_names_and_args": 0.1428571428571429,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Connect",
+    "intent": "Suggest, glancing at the pieces, that the pieces should be touching.",
+    "gold": [
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The pieces should be touching"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I think these pieces should be touching to fit together correctly."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.25,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Try",
+    "intent": "Suggest, glancing down then back, that they try it a different way.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          200
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Maybe try another  way?"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Maybe we should try that a different way?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.2857142857142857,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Continue",
+    "intent": "Tell them that's good, but ask them to do the next step.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "That is good. But could you do this."
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "That sounds good! Now, could you please move on to the next step?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "right",
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "right"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.25,
+    "sim_names_and_args": 0.125,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Finished",
+    "intent": "Celebrate enthusiastically that they finished everything, raising your arms.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "both"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "love"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "YAY. You got it all! Hooray. I am so proud of you."
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "both"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Yay! You did it! You finished everything! That is absolutely fantastic!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.2222222222222222,
+    "sim_names_and_args": 0.11111111111111116,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "DefaultCenter",
+    "intent": "Return your gaze to center and reset to a neutral expression, lowering your arms.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "both"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      }
+    ],
+    "sim_names_only": 0.19999999999999996,
+    "sim_names_and_args": 0.19999999999999996,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "DefaultDown",
+    "intent": "Look down and reset to a neutral expression, lowering your arms.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "both"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5,
+    "sim_names_and_args": 0.16666666666666663,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Rotate x [dir] [set_A_yellow_square]",
+    "intent": "Ask them, with a thinking expression, to spin the yellow square to the left, gesturing with your arms and holding a head tilt while they do it.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Spin the yellow square left "
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "large"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          700
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "right"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1800
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "medium"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please spin the yellow square to the left for me?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "left",
+          "both"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "3000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "medium"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5454545454545454,
+    "sim_names_and_args": 0.18181818181818177,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Rotate x [dir] [set_B_red_triangle]",
+    "intent": "Ask them, with a thinking expression, to spin the red medium triangle to the right, gesturing with your arms and holding a head tilt while they do it.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Spin the red medium triangle right "
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "large"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          700
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "left"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1800
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "medium"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please spin the red medium triangle to the right for me?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "right",
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "right",
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "3000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "both"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "medium"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5,
+    "sim_names_and_args": 0.16666666666666663,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Keep rotating",
+    "intent": "Tell them to keep spinning it.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Keep spinning"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Keep spinning it! You are doing a great job!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.18181818181818177,
+    "sim_names_and_args": 0.09090909090909094,
+    "retries_needed": 3,
+    "still_fallback": false
+  },
+  {
+    "label": "Rotate little [dir] [set_A_yellow_square]",
+    "intent": "Ask them, with a curious look, to spin it a little more in that direction.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Spin a little more left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please spin it a little more in that direction?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Rotate little [dir] [set_B_red_triangle]",
+    "intent": "Ask them, with a curious look, to spin it a little more in that direction.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Spin a little more right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please spin it a little more in that direction?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Flip x [set_A_yellow_square]",
+    "intent": "Ask them, with a thinking head tilt, to try flipping the yellow square.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          200
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you try flipping the yellow square "
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please try flipping the yellow square?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.375,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Flip x [set_B_red_triangle]",
+    "intent": "Ask them, with a thinking head tilt, to try flipping the red medium triangle.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          200
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you try flipping the red medium triangle "
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you try flipping the red medium triangle?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.375,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Swap x and y [set_A_yellow_square]",
+    "intent": "Ask them, glancing down, to swap the yellow square and the blue small triangle.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Swap the yellow square  and the blue small triangle"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please swap the yellow square and the small blue triangle for me?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.4285714285714286,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Swap x and y [set_B_red_triangle]",
+    "intent": "Ask them, glancing down, to swap the red medium triangle and the purple piece.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Swap the red medium triangle  and the purple piece"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please swap the red medium triangle and the purple piece for me?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.2857142857142857,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Missing x [set_A_yellow_square]",
+    "intent": "Tell them, with a scared/concerned head tilt after glancing around, that they're missing the yellow square.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "You are missing the yellow square "
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I'm sorry, but you seem to be missing the yellow square."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.6153846153846154,
+    "sim_names_and_args": 0.15384615384615385,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Missing x [set_B_red_triangle]",
+    "intent": "Tell them, with a scared/concerned head tilt after glancing around, that they're missing the red medium triangle.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          300
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "You are missing the red medium triangle "
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "medium"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Oh no! It looks like you're missing the red medium triangle."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "medium"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      }
+    ],
+    "sim_names_only": 0.6153846153846154,
+    "sim_names_and_args": 0.23076923076923073,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Connect x with y [set_A_yellow_square]",
+    "intent": "Ask them, glancing down, to connect the yellow square with the blue small triangle.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Connect the yellow square  with the blue small triangle"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please connect the yellow square to the small blue triangle?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.4285714285714286,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Connect x with y [set_B_red_triangle]",
+    "intent": "Ask them, glancing down, to connect the red medium triangle with the purple piece.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Connect the red medium triangle  with the purple piece"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please connect the red medium triangle with the purple piece?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.4285714285714286,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Connect corner of x [set_A_yellow_square]",
+    "intent": "Ask them, glancing down, to connect the corner of the yellow square with the blue small triangle.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Connect the corner of yellow square  with the blue small triangle"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please connect the corner of the yellow square with the small blue triangle?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.4285714285714286,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Connect corner of x [set_B_red_triangle]",
+    "intent": "Ask them, glancing down, to connect the corner of the red medium triangle with the purple piece.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Connect the corner of red medium triangle  with the purple piece"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please connect the corner of that red medium triangle to the purple piece?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.4285714285714286,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Remove x [set_A_yellow_square]",
+    "intent": "Ask them, with a confused expression and pointing, to remove the yellow square.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "left"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Remove the yellow square "
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "up",
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please remove the yellow square?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "right"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.25,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Remove x [set_B_red_triangle]",
+    "intent": "Ask them, with a confused expression and pointing, to remove the red medium triangle.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "left"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Remove the red medium triangle "
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please remove that medium red triangle?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "right"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.25,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Move x [loc] [set_A_yellow_square]",
+    "intent": "Ask them to move the yellow square to the top left, then glance that way.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Move the yellow square top left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          800
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "upperLeft"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please move the yellow square to the top left corner?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "upperLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Move x [loc] [set_B_red_triangle]",
+    "intent": "Ask them to move the red medium triangle to the bottom right, then glance that way.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Move the red medium triangle bottom right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          800
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please move the red medium triangle to the bottom right?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "2000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 4,
+    "still_fallback": false
+  },
+  {
+    "label": "Slide x [loc] [set_A_yellow_square]",
+    "intent": "Ask them to slide the yellow square a little further to the top left.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Slide the yellow square a little more top left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          800
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "upperLeft"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "upperLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "upperLeft",
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please slide the yellow square a little further to the top left?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "right"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5,
+    "sim_names_and_args": 0.09999999999999998,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Slide x [loc] [set_B_red_triangle]",
+    "intent": "Ask them to slide the red medium triangle a little further to the bottom right.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Slide the red medium triangle a little more bottom right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          800
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "lowerRight",
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please slide that red medium triangle a little further to the bottom right for me?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "right"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5,
+    "sim_names_and_args": 0.09999999999999998,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Find x [set_A_yellow_square]",
+    "intent": "Ask them, with a curious look and pointing, to find the yellow square, then glance toward the table.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "left"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you find the yellow square"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "lowerRight",
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you help me find the yellow square?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.3076923076923077,
+    "sim_names_and_args": 0.07692307692307687,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Find x [set_B_red_triangle]",
+    "intent": "Ask them, with a curious look and pointing, to find the red medium triangle, then glance toward the table.",
+    "gold": [
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "left"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you find the red medium triangle"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "down",
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please find the red medium triangle?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "PointAt",
+        "args": [
+          "default",
+          "right"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.33333333333333337,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Just Location [set_A_yellow_square]",
+    "intent": "State just a location out loud, then glance further that way.",
+    "gold": [
+      {
+        "name": "SayText",
+        "args": [
+          "top left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "more top left"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The door is over there."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.1428571428571429,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Just Location [set_B_red_triangle]",
+    "intent": "State just a location out loud, then glance further that way.",
+    "gold": [
+      {
+        "name": "SayText",
+        "args": [
+          "bottom right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "more bottom right"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The window."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.1428571428571429,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Check X [set_A_yellow_square]",
+    "intent": "Ask them, with a scared/careful head tilt, to double check the yellow square again.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you check yellow square again?"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please double check that yellow square again? I'm a bit nervous about it."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.1428571428571429,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Check X [set_B_red_triangle]",
+    "intent": "Ask them, with a scared/careful head tilt, to double check the red medium triangle again.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Can you check red medium triangle again?"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "medium"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Could you please double check that red medium triangle again? I'm a little worried we missed something."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "medium"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.1428571428571429,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Just Color [set_A_yellow_square]",
+    "intent": "State just the color of the piece.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The yellow one"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Which piece are you referring to? Please point it out so I can see it better."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.19999999999999996,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Just Color [set_B_red_triangle]",
+    "intent": "State just the color of the piece.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The red one"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The piece is blue."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      }
+    ],
+    "sim_names_only": 0.19999999999999996,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Just Piece [set_A_yellow_square]",
+    "intent": "State just the name of the piece.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The yellowsquare"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I am sorry, but I do not know which piece you are referring to. Could you please clarify?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.19999999999999996,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Just Piece [set_B_red_triangle]",
+    "intent": "State just the name of the piece.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The redmedium triangle"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I'm sorry, I'm not sure which piece you are referring to. Could you please provide more context or tell me which piece you mean?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4,
+    "sim_names_and_args": 0.19999999999999996,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "X wrong spot [set_A_yellow_square]",
+    "intent": "Tell them, with a scared/concerned expression, that the yellow square is in the wrong spot.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The  yellow square  is in the wrong spot"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "down"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Oh no, I think the yellow square is in the wrong spot."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.1428571428571429,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "X wrong spot [set_B_red_triangle]",
+    "intent": "Tell them, with a scared/concerned expression, that the red medium triangle is in the wrong spot.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The  red medium triangle  is in the wrong spot"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Oh no, that red medium triangle is in the wrong spot!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4,
+    "sim_names_and_args": 0.19999999999999996,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "X wrong direction [set_A_yellow_square]",
+    "intent": "Tell them, with a scared/concerned expression, that the yellow square is facing the wrong way.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The yellow square  is facing the wrong way"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Oh no, look! That yellow square is facing the wrong way! We need to fix it right now."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      }
+    ],
+    "sim_names_only": 0.4285714285714286,
+    "sim_names_and_args": 0.2857142857142857,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "X wrong direction [set_B_red_triangle]",
+    "intent": "Tell them, with a scared/concerned expression, that the red medium triangle is facing the wrong way.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "The red medium triangle  is facing the wrong way"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "right",
+          "small"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "scared"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Oh no, I'm worried! The red medium triangle is facing the wrong way."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5,
+    "sim_names_and_args": 0.33333333333333337,
+    "retries_needed": 3,
+    "still_fallback": false
+  },
+  {
+    "label": "Missing",
+    "intent": "Say you think a piece is missing and ask them to look for it on the table, glancing side to side first.",
+    "gold": [
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerLeft"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "lowerRight"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          500
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "I think there is a piece missing.  can  you try to find it on the table?"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "left"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "right"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Hmm, it looks like a piece is missing. Could you help me look for it on the table?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5555555555555556,
+    "sim_names_and_args": 0.33333333333333337,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "Direct",
+    "intent": "Tell them, apologetically, that you forgot the piece is actually in the green bag.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "looking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "oooops. The piece is in  .... the green bag.  I forgot about it!"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "confused"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Oh, I am so sorry! I just realized that the piece is actually in the green bag."
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.2857142857142857,
+    "sim_names_and_args": 0.0,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "All",
+    "intent": "Ask, with a thinking head tilt, whether they have all the pieces.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Do you have all the pieces?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          1000
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "large"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "thinking"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Do you have all the pieces?"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "default"
+        ]
+      }
+    ],
+    "sim_names_only": 0.5,
+    "sim_names_and_args": 0.375,
+    "retries_needed": 0,
+    "still_fallback": false
+  },
+  {
+    "label": "bye",
+    "intent": "Say goodbye happily, with a small head tilt.",
+    "gold": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Bye bye"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "name": "SetEyes",
+        "args": [
+          "happy"
+        ]
+      },
+      {
+        "name": "LookInDirection",
+        "args": [
+          "center"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "left",
+          "small"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "500"
+        ]
+      },
+      {
+        "name": "SayText",
+        "args": [
+          "Goodbye! It was so wonderful to spend time with you!"
+        ]
+      },
+      {
+        "name": "Pause",
+        "args": [
+          "1000"
+        ]
+      },
+      {
+        "name": "TiltHead",
+        "args": [
+          "middle",
+          "small"
+        ]
+      },
+      {
+        "name": "SetEyes",
+        "args": [
+          "neutral"
+        ]
+      }
+    ],
+    "sim_names_only": 0.375,
+    "sim_names_and_args": 0.25,
+    "retries_needed": 0,
+    "still_fallback": false
+  }
+]

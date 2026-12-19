@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<robot name="quori" xmlns:xacro="http://ros.org/wiki/xacro">
+
+  <!-- All values in meters, from REV-A STEP CAD (Feb 2021) -->
+  <xacro:property name="base_plate_radius" value="0.140"/>
+  <xacro:property name="base_plate_height" value="0.010"/>
+  <xacro:property name="base_plate_z_offset" value="0.200"/>
+
+  <xacro:property name="diff_base_radius" value="0.140"/>
+  <xacro:property name="diff_base_height" value="0.060"/>
+
+  <xacro:property name="mesh_z_offset" value="-0.046"/>
+  <xacro:property name="mesh_yaw_offset" value="${pi/2}"/>
+
+  <xacro:property name="lidar_plate_radius" value="0.130"/>
+  <xacro:property name="lidar_plate_height" value="0.007"/>
+  <xacro:property name="lidar_plate_z_offset" value="${base_plate_z_offset - 0.10205}"/>
+
+  <xacro:property name="spine_radius" value="0.035"/>
+  <xacro:property name="spine_height" value="1.144"/>
+  <xacro:property name="spine_x_offset" value="0.070"/>
+
+  <xacro:property name="neck_travel" value="0.174"/>
+  <xacro:property name="head_tilt_x_off" value="0.148"/>
+
+  <xacro:property name="collar_radius" value="0.050"/>
+  <xacro:property name="collar_height" value="0.040"/>
+
+  <xacro:property name="neck_width" value="0.120"/>
+  <xacro:property name="neck_depth" value="0.060"/>
+  <xacro:property name="neck_height" value="0.040"/>
+
+  <xacro:property name="head_width" value="0.200"/>
+  <xacro:property name="head_depth" value="0.030"/>
+  <xacro:property name="head_height" value="0.080"/>
+
+  <xacro:property name="wheel_radius" value="0.065"/>
+  <xacro:property name="wheel_width" value="0.030"/>
+  <xacro:property name="wheel_yoff" value="0.1615"/>
+  <xacro:property name="wheel_xoff" value="-0.117935"/>
+
+  <xacro:property name="caster_radius" value="0.0381"/>
+  <xacro:property name="caster_xoff" value="0.16746"/>
+  <xacro:property name="caster_yoff" value="0.115"/>
+
+  <xacro:property name="lidar_xoff" value="0.0775"/>
+  <xacro:property name="lidar_zoff" value="${lidar_plate_height/2}"/>
+
+  <xacro:property name="cam_top_xoff" value="0.060"/>
+  <xacro:property name="cam_top_zoff" value="${head_height/2 + 0.01}"/>
+
+  <xacro:property name="respeaker_x" value="${spine_x_offset}"/>
+  <xacro:property name="respeaker_y" value="0.0"/>
+  <xacro:property name="respeaker_z" value="1.333"/>
+  <xacro:property name="respeaker_yaw" value="${pi/4}"/>
+
+  <xacro:property name="head_speaker_x" value="0.052"/>
+  <xacro:property name="head_speaker_y" value="0.060"/>
+  <xacro:property name="head_speaker_z" value="0.040"/>
+  <xacro:property name="head_speaker_pitch" value="${pi/2}"/>
+  <xacro:property name="head_speaker_yaw" value="${pi}"/>
+
+  <xacro:property name="base_speaker_x" value="0.050"/>
+  <xacro:property name="base_speaker_y" value="0.060"/>
+  <xacro:property name="base_speaker_z" value="${base_plate_height/2 + 0.03}"/>
+
+</robot>

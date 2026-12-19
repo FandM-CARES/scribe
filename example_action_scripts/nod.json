@@ -1,0 +1,17 @@
+{
+  "intent": "nod",
+  "description": "Nod head yes",
+  "actionList": [
+    {"name": "SetEyes", "args": ["happy"]},
+    {"name": "LookInDirection", "args": ["down"]},
+    {"name": "Pause", "args": ["300"]},
+    {"name": "LookInDirection", "args": ["up"]},
+    {"name": "Pause", "args": ["300"]},
+    {"name": "LookInDirection", "args": ["down"]},
+    {"name": "Pause", "args": ["300"]},
+    {"name": "LookInDirection", "args": ["up"]},
+    {"name": "Pause", "args": ["300"]},
+    {"name": "LookInDirection", "args": ["center"]},
+    {"name": "SetEyes", "args": ["neutral"]}
+  ]
+}

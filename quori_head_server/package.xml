@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>quori_head_server</name>
+  <version>0.1.0</version>
+  <description>Action server for Quori head movement</description>
+  <maintainer email="jrw@fandm.edu">Willie Wilson</maintainer>
+  <license>MIT</license>
+
+  <url type="website">https://fandm-cares.github.io</url>
+  <author email="jrw@fandm.edu">Willie Wilson</author>
+  <author email="mmealey@fandm.edu">Maddie Mealey</author>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>quori_head_interfaces</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

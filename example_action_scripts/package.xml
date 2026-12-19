@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>example_action_scripts</name>
+  <version>0.1.0</version>
+  <description>Sample JSON action scripts, shared by every robot backend's run_behavior service</description>
+  <maintainer email="jrw@fandm.edu">Willie Wilson</maintainer>
+  <license>MIT</license>
+
+  <url type="website">https://fandm-cares.github.io</url>
+  <author email="jrw@fandm.edu">Willie Wilson</author>
+  <author email="mmealey@fandm.edu">Maddie Mealey</author>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

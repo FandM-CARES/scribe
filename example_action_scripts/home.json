@@ -1,0 +1,10 @@
+{
+  "intent": "home",
+  "description": "Return to neutral home position",
+  "actionList": [
+    {"name": "SetEyes", "args": ["neutral"]},
+    {"name": "LookInDirection", "args": ["center"]},
+    {"name": "PointAt", "args": ["default", "both"]},
+    {"name": "TiltHead", "args": ["middle", "small"]}
+  ]
+}

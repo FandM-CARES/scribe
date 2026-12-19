@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>nao_social</name>
+  <version>0.1.0</version>
+  <description>
+    NAO implementation of the /social_robot/* interface (real and print
+    backends; no simulation). The real backend needs naoqi_driver2, which is
+    not included here; see the root README.
+  </description>
+  <maintainer email="jrw@fandm.edu">Willie Wilson</maintainer>
+  <license>MIT</license>
+
+  <url type="website">https://fandm-cares.github.io</url>
+  <author email="jrw@fandm.edu">Willie Wilson</author>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>diagnostic_msgs</exec_depend>
+
+  <depend>social_robot_interfaces</depend>
+  <exec_depend>example_action_scripts</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

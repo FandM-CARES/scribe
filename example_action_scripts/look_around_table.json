@@ -1,0 +1,21 @@
+{
+  "intent": "look_for_something",
+  "description": "Look down at table and around, as if searching for something",
+  "actionList": [
+    {"name": "SetEyes", "args": ["thinking"]},
+    {"name": "LookInDirection", "args": ["down"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "LookInDirection", "args": ["lowerLeft"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "LookInDirection", "args": ["lowerRight"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "LookInDirection", "args": ["lowerLeft"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "LookInDirection", "args": ["lowerRight"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "LookInDirection", "args": ["down"]},
+    {"name": "Pause", "args": ["1000"]},
+    {"name": "LookInDirection", "args": ["center"]},
+    {"name": "SetEyes", "args": ["neutral"]}
+  ]
+}
